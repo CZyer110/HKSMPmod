@@ -1,0 +1,342 @@
+on_actions = {
+    on_startup = {
+        effect = {
+			if = {
+				limit = {
+					has_game_rule = {
+						rule = hks_sooo_optimisation
+						option = sooo_optimisation_on
+					}
+				}
+				every_country = {
+					limit = {
+						is_ai = yes
+						OR = {
+							tag = OMA
+							tag = KUW
+							tag = YEM
+							tag = SAU
+							tag = AFA
+							tag = LIB
+							tag = JOR
+							tag = PAL
+							tag = LEB
+							tag = SYR
+							#tag = IRQ
+							#tag = PER
+							#tag = AFG
+							tag = SIK
+							tag = KHM
+							tag = GSM
+							tag = XSM
+							tag = NXM
+							tag = MON
+							tag = TAN
+							tag = TIB
+							tag = NEP
+							tag = BHU
+							tag = MEN
+							tag = MAN
+							tag = SHX
+							tag = XIC
+							tag = SIC
+							tag = YUN
+							tag = GXC
+							tag = GDC
+							tag = HBC
+							tag = SND
+							tag = IRE
+							tag = ALB
+							tag = ICE
+							tag = LUX
+							tag = GUA
+							tag = ELS
+							tag = HON
+							tag = DOM
+							tag = HAI
+							tag = CUB
+							tag = NIC
+							tag = COS
+							tag = PAN
+							tag = BRM
+							tag = MAL
+							tag = COL
+							tag = VEN
+							tag = ECU
+							tag = PRU
+							tag = BOL
+						}
+					}
+					add_ideas = sooo_game_speed_balance
+					set_rule = { #DLC
+						can_not_declare_war = yes
+					}
+					country_lock_all_division_template = yes
+					add_equipment_to_stockpile = {
+						type = infantry_equipment
+						amount = 3000
+					}
+				}
+			}
+			else_if = {
+				limit = {
+					has_game_rule = {
+						rule = hks_sooo_optimisation
+						option = sooo_optimisation_hard
+					}
+				}
+				every_country = {
+					limit = {
+						OR = {
+							#tag = LIB
+							tag = TIB
+							tag = NEP
+							tag = BHU
+							tag = GUA
+							tag = ELS
+							tag = HON
+							tag = DOM
+							tag = HAI
+							tag = CUB
+							tag = NIC
+							tag = COS
+							tag = PAN
+							tag = COL
+							tag = VEN
+							tag = ECU
+							tag = PRU
+							tag = BOL
+							tag = ARG
+							tag = BRA
+							tag = CHL
+							tag = PAR
+							tag = URG
+							tag = MEX
+						}
+					}
+					LIB = { 
+						annex_country = { target = PREV }
+						every_owned_state = {
+							add_core_of = PREV
+							set_building_level = {
+								type = arms_factory 
+								level = 0
+							}
+							set_building_level = {
+								type = industrial_complex  
+								level = 0
+							}
+							set_building_level = {
+								type = dockyard   
+								level = 0
+							}
+						}
+						add_ideas = sooo_non_played_country
+						set_rule = { #DLC
+							can_not_declare_war = yes
+						}
+						country_lock_all_division_template = yes
+					}
+					ENG = {
+						if = { 
+							limit = { YEM = { exists = yes } }
+							annex_country = { target = YEM }
+						}
+						if = { 
+							limit = { OMA = { exists = yes } }
+							annex_country = { target = OMA }
+						}
+						if = { 
+							limit = { KUW = { exists = yes } }
+							annex_country = { target = KUW }
+						}
+						if = { 
+							limit = { PAL = { exists = yes } }
+							annex_country = { target = PAL }
+						}
+						if = { 
+							limit = { JOR = { exists = yes } }
+							annex_country = { target = JOR }
+						}
+						every_owned_state = {
+							limit = {
+								OR = {
+									is_core_of = YEM
+									is_core_of = IMO
+									is_core_of = OMA
+									is_core_of = KUW
+									is_core_of = PAL
+									is_core_of = JOR
+								}
+							}
+							set_compliance = 70
+						}
+					}
+					FRA = {
+						if = { 
+							limit = { SYR = { exists = yes } }
+							annex_country = { target = SYR }
+						}
+						if = { 
+							limit = { LEB = { exists = yes } }
+							annex_country = { target = LEB }
+						}
+						every_owned_state = {
+							limit = {
+								OR = {
+									is_core_of = SYR
+									is_core_of = LEB
+								}
+							}
+							set_compliance = 70
+						}
+					}
+					RAJ = {
+						if = { 
+							limit = { BRM = { exists = yes } }
+							annex_country = { target = BRM }
+						}
+						every_owned_state = {
+							limit = { is_core_of = BRM }
+							set_compliance = 30
+						}
+					}
+					AST = {
+						if = { 
+							limit = { NZL = { exists = yes } }
+							annex_country = { target = NZL }
+						}
+						every_owned_state = {
+							limit = { is_core_of = NZL }
+							set_compliance = 30
+						}
+					}
+					SOV = {
+						if = { 
+							limit = { TAN = { exists = yes } }
+							annex_country = { target = TAN }
+						}
+					}
+					GXC = {
+						if = { 
+							limit = { GDC = { exists = yes } }
+							annex_country = { target = GDC }
+						}
+						if = { 
+							limit = { YUN = { exists = yes } }
+							annex_country = { target = YUN }
+						}
+						every_owned_state = { add_core_of = PREV }
+					}
+					XIC = {
+						if = { 
+							limit = { SIC = { exists = yes } }
+							annex_country = { target = SIC }
+							every_owned_state = { add_core_of = PREV }
+						}
+					}
+					SIK = {
+						if = { 
+							limit = { KHM = { exists = yes } }
+							annex_country = { target = KHM }
+							every_owned_state = { add_core_of = PREV }
+						}
+					}
+					XSM = {
+						if = { 
+							limit = { GSM = { exists = yes } }
+							annex_country = { target = GSM }
+						}
+						if = { 
+							limit = { NXM = { exists = yes } }
+							annex_country = { target = NXM }
+						}
+						every_owned_state = { add_core_of = PREV }
+					}
+					HBC = {
+						if = { 
+							limit = { SND = { exists = yes } }
+							annex_country = { target = SND }
+							every_owned_state = { add_core_of = PREV }
+						}
+					}
+				}
+				every_country = {
+					limit = {
+						is_ai = yes
+						OR = {
+							tag = SAU
+							tag = AFA
+							tag = COG
+							tag = IRQ
+							tag = PER
+							tag = AFG
+							tag = SIK
+							tag = XSM
+							tag = MON
+							tag = MEN
+							tag = MAN
+							tag = SHX
+							tag = XIC
+							tag = GXC
+							tag = HBC
+							tag = IRE
+							tag = ALB
+							tag = ICE
+							tag = LUX
+							tag = MAL
+							tag = CAN
+							tag = SWI
+							tag = PHI
+							tag = INS
+							tag = AST
+							tag = SAF
+						}
+					}
+					add_ideas = sooo_game_speed_balance
+					set_rule = { #DLC
+						can_not_declare_war = yes
+					}
+					country_lock_all_division_template = yes
+				}
+			}
+		}
+    }
+	on_monthly = {
+        effect = {
+            every_country = {
+				if = {
+					limit = {
+						is_ai = yes
+						num_of_factories < 5
+						OR = {
+							has_game_rule = {
+								rule = hks_sooo_optimisation
+								option = sooo_optimisation_on
+							}
+							has_game_rule = {
+								rule = hks_sooo_optimisation
+								option = sooo_optimisation_hard
+							}
+						}
+						NOT = {
+							OR = {
+								has_idea = sooo_game_speed_balance
+								has_idea = sooo_non_played_country
+							}
+						}
+					}
+					add_ideas = sooo_game_speed_balance
+					set_rule = { #DLC
+						can_not_declare_war = yes
+					}
+					country_lock_all_division_template = yes
+					add_equipment_to_stockpile = {
+						type = infantry_equipment
+						amount = 3000
+					}
+				}
+			}
+        }
+    }
+}

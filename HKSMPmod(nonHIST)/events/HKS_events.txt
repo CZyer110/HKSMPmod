@@ -185,7 +185,7 @@ country_event = {
 	id = ai_capitulate.1
 	title = ai_capitulate.1.t
 	desc = ai_capitulate.1.desc
-	picture = GFX_report_event_gathering_protest
+	picture = GFX_report_event_yugoslavian_split
 	is_triggered_only = yes
 
 	option = { # Аннексия
@@ -193,17 +193,21 @@ country_event = {
 		ai_chance = {
 			factor = 10
 		}
-		#custom_effect_tooltip = ai_capitulate_annex_tt
+		custom_effect_tooltip = ai_capitulate_a_tooltip # Подсказка игроку
 		hidden_effect = {
+			clr_global_flag = ai_event_active # Глобал флаг для того чтобы ивентики не ломались, если появятся одновременно
+			# Аннекс и передача флота
 			every_country = {
 				limit = { has_country_flag = ai_capitulated_country }
+				transfer_navy = { target = event_target:boss_country }
 				event_target:boss_country = { annex_country = { target = PREV } }
 			}
-			every_state = { clr_state_flag = ai_capitulate_states }
-			every_country = {
-				limit = { has_country_flag = ai_capitulated_country }
-				clr_country_flag = ai_capitulated_country
+			# Очистка флагов
+			every_state = {
+				clr_state_flag = ai_boss_states
+				clr_state_flag = ai_capitulate_states
 			}
+			every_country = { clr_country_flag = ai_capitulated_country }
 			clr_country_flag = ai_boss_country
 		}
 	}
@@ -213,16 +217,41 @@ country_event = {
 		ai_chance = {
 			factor = 0
 		}
-		#custom_effect_tooltip = ai_capitulate_puppet_tt
+		custom_effect_tooltip = ai_capitulate_b_tooltip # Подсказка игроку
 		hidden_effect = {
+			clr_global_flag = ai_event_active # Глобал флаг для того чтобы ивентики не ломались, если появятся одновременно
+			# Передача флота, нацдух, выделение как марионетка
 			every_country = {
 				limit = { has_country_flag = ai_capitulated_country }
 				event_target:boss_country = { puppet = PREV } 
+				transfer_navy = { target = event_target:boss_country }
+				add_ideas = ai_capitulate_cic_transfer_idea
+				
+				# Ресурсы и очистка флагов
+				every_owned_state = {
+					PREV = {
+						give_resource_rights = {
+							receiver = event_target:boss_country
+							state = PREV
+						}
+					}
+				}
+				every_owned_state = {
+					limit = { 
+						OR = {
+							is_core_of = event_target:boss_country 
+							is_claimed_by = event_target:boss_country 
+						}
+					}
+					transfer_state_to = event_target:boss_country
+				}
 			}
-			every_state = { clr_state_flag = ai_capitulate_states }
-			every_country = {
-				limit = { has_country_flag = ai_capitulated_country }
-				clr_country_flag = ai_capitulated_country
+			
+			# Очистка флагов
+			every_country = { clr_country_flag = ai_capitulated_country }
+			every_state = {
+				clr_state_flag = ai_boss_states
+				clr_state_flag = ai_capitulate_states
 			}
 			clr_country_flag = ai_boss_country
 		}
@@ -236,40 +265,18 @@ country_event = {
 		trigger = {
 			
 		}
-		#custom_effect_tooltip = ai_capitulate_divide_tt
+		custom_effect_tooltip = ai_capitulate_c_tooltip # Подсказка игроку
 		hidden_effect = {
-			every_country = {
-				limit = { has_country_flag = ai_capitulated_country }
-				save_event_target_as = current_capitulated
-
-				# 1. Аннексируем, чтобы победитель получил владение (own) территориями
-				event_target:boss_country = { 
-					annex_country = { target = PREV transfer_troops = yes } 
-				}
-
-				# 2. Если страна всё ещё существует (например, правительство в изгнании) — делаем её марионеткой напрямую
-				if = {
-					limit = { exists = yes }
-					event_target:boss_country = { puppet = event_target:current_capitulated }
-				}
-				# 3. Если страна не существует — используем release_puppet (он сработает только для несуществующих)
-				else = {
-					event_target:boss_country = { release_puppet = event_target:current_capitulated }
-				}
-
-				# 4. Передаём марионетке все территории, помеченные флагом (включая не-ядра)
-				every_state = {
-					limit = { has_state_flag = ai_capitulate_states }
-					event_target:boss_country = { 
-						#transfer_state_to = event_target:current_capitulated 
-					}
-				}
-			}
+			# Выделение множества марионеток
 			every_possible_country = {
 				limit = {
 					exists = no
 					NOT = { has_country_flag = ai_capitulated_country }
 					any_core_state = { has_state_flag = ai_capitulate_states }
+				}
+				every_core_state = {
+					limit = {  has_state_flag = ai_capitulate_states }
+					transfer_state_to = event_target:boss_country
 				}
 				event_target:boss_country = {
 					release_puppet_on_controlled = PREV
@@ -278,13 +285,191 @@ country_event = {
 						autonomy_state = autonomy_integrated_puppet
 					}
 				}
+				add_ideas = ai_capitulate_integrated_cic_transfer_idea
 			}
-			every_state = { clr_state_flag = ai_capitulate_states }
+			
+			# Выделение как марионетка только в их национальных регионах
 			every_country = {
 				limit = { has_country_flag = ai_capitulated_country }
-				clr_country_flag = ai_capitulated_country
+				if = {
+					limit = { exists = yes }
+					event_target:boss_country = {
+						puppet = PREV
+					}
+				}
+				else = {
+					event_target:boss_country = {
+						release_puppet = PREV
+					}
+				}
+				# Передача флота, нацдух, ресурсы
+				transfer_navy = { target = event_target:boss_country } 
+				add_ideas = ai_capitulate_cic_transfer_idea
 			}
+			
+			# Очистка флагов (не всех)
+			every_country = { clr_country_flag = ai_capitulated_country }
 			clr_country_flag = ai_boss_country
+			
+			# Ивент для продолжения эффектов
+			country_event = { id = ai_capitulate.2 hours = 1 }
+		}
+	}
+	option = { # Забрать мейнланд
+		name = ai_capitulate.1.d
+		ai_chance = {
+			factor = 0
+		}
+		trigger = {
+			NOT = {
+				all_state = {
+					has_state_flag = ai_capitulate_states
+					is_on_same_continent_as = ROOT # на том же континенте
+				}
+			}
+		}
+		custom_effect_tooltip = ai_capitulate_d_tooltip # Подсказка игроку
+		hidden_effect = {
+			# Выделение множества марионеток
+			every_possible_country = {
+				limit = {
+					exists = no
+					NOT = { has_country_flag = ai_capitulated_country }
+					any_core_state = { has_state_flag = ai_capitulate_states }
+				}
+				every_core_state = {
+					limit = {  has_state_flag = ai_capitulate_states }
+					transfer_state_to = event_target:boss_country
+				}
+				event_target:boss_country = {
+					release_puppet_on_controlled = PREV
+					set_autonomy = { 
+						target = PREV
+						autonomy_state = autonomy_integrated_puppet
+					}
+				}
+				add_ideas = ai_capitulate_integrated_cic_transfer_idea
+			}
+			
+			# Выделение как марионетка только в их национальных регионах
+			every_country = {
+				limit = { has_country_flag = ai_capitulated_country }
+				if = {
+					limit = { exists = yes }
+					event_target:boss_country = {
+						puppet = PREV
+					}
+				}
+				else = {
+					event_target:boss_country = {
+						release_puppet = PREV
+					}
+				}
+				# Передача флота, нацдух, ресурсы
+				transfer_navy = { target = event_target:boss_country } 
+				add_ideas = ai_capitulate_cic_transfer_idea
+			}
+			
+			# Очистка флагов (не всех)
+			every_country = { clr_country_flag = ai_capitulated_country }
+			clr_country_flag = ai_boss_country
+			
+			# Ивент для продолжения эффектов
+			country_event = { id = ai_capitulate.3 hours = 1 }
+		}
+	}
+}
+country_event = {
+	id = ai_capitulate.2
+	is_triggered_only = yes
+	hidden = yes
+	immediate = {
+		clr_global_flag = ai_event_active # Глобал флаг для того чтобы ивентики не ломались, если появятся одновременно
+		
+		# Забираем все регионы с нацкорками и претензиями, нормально выделяем раздробленные государства
+		every_state = {
+			limit = { 
+				OR = {
+					AND = {
+						has_state_flag = ai_capitulate_states
+						OR = {
+							is_core_of = event_target:boss_country 
+							is_claimed_by = event_target:boss_country 
+						}
+					}
+					has_state_flag = ai_boss_states
+				}
+			}
+			transfer_state_to = ROOT
+		}
+		
+		# Отбираем ресурсы
+		every_state = {
+			limit = {
+				has_state_flag = ai_capitulate_states
+				NOT = { is_owned_by = ROOT }
+			}
+			owner = {
+				give_resource_rights = {
+					receiver = ROOT
+					state = PREV
+				}
+			}
+		}
+		
+		# Вот теперь полностью очищаем флаги
+		every_state = {
+			clr_state_flag = ai_boss_states
+			clr_state_flag = ai_capitulate_states
+		}
+	}
+}
+country_event = {
+	id = ai_capitulate.3
+	is_triggered_only = yes
+	hidden = yes
+	immediate = {
+		clr_global_flag = ai_event_active # Глобал флаг для того чтобы ивентики не ломались, если появятся одновременно
+		
+		# Забираем все регионы с нацкорками, претензиями и на нашем континенте!!!, нормально выделяем раздробленные государства
+		every_state = { 
+			limit = { 
+				OR = {
+					AND = {
+						has_state_flag = ai_capitulate_states
+						OR = {
+							is_core_of = event_target:boss_country 
+							is_claimed_by = event_target:boss_country 
+						}
+					}
+					AND = {
+						has_state_flag = ai_capitulate_states
+						is_on_same_continent_as = ROOT # на том же континенте
+					}
+					has_state_flag = ai_boss_states
+				}
+			}
+			transfer_state_to = ROOT
+		}
+		
+		# Отбираем ресурсы
+		every_state = { 
+			limit = {
+				has_state_flag = ai_capitulate_states
+				NOT = { is_owned_by = ROOT }
+			}
+			owner = {
+				give_resource_rights = {
+					receiver = ROOT
+					state = PREV
+				}
+			}
+		}
+		
+		# Вот теперь полностью очищаем флаги
+		every_state = {
+			clr_state_flag = ai_boss_states
+			clr_state_flag = ai_capitulate_states
 		}
 	}
 }

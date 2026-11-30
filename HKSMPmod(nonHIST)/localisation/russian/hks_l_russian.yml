@@ -28,12 +28,20 @@
  country_status_events.4.d_major: "Любое государство не вечно, и народ страны всегда это понимал. Бывшая великая нация, о которой написано в каждом учебнике мира, останется лишь в небольших заголовках газет."
  country_status_events.4.a: "Ещё один обездоленный"
  
- ai_capitulate.1.t: "Страна капитулирует"
- ai_capitulate.1.desc: "Без задержки остальных"
- ai_capitulate.1.a: "Аннексия"
- ai_capitulate.1.b: "Одна марионетка"
- ai_capitulate.1.c: "Разделение на марионетки"
+ ai_capitulate.1.t: "Быстрая капитуляция"
+ ai_capitulate.1.desc: "Выбери одну из форм капитуляции твоего врага. \n\nНаведись на вариант для подробностей"
+ ai_capitulate.1.a: "§RАннексия§!"
+ ai_capitulate_a_tooltip: "§YАннексировать все территории капитулировавших стран. \n\nВы также получите их флот§!"
+ ai_capitulate.1.b: "§CОдна марионетка§!"
+ ai_capitulate_b_tooltip: "§YКапитулировавшие страны будут замарионечены, кроме ваших нацкорок и претензий. \n\nВы также получите их флот, ресурсы и репарации§!"
+ ai_capitulate.1.c: "§0Раздробить на марионетки§!"
+ ai_capitulate_c_tooltip: "§YВсё раздробленно на марионетки, кроме ваших нацкорок и претензий. \n\nВы также получите их флот, ресурсы и репарации§!"
+ ai_capitulate.1.d: "§7Замарионетить колонии§!"
+ ai_capitulate_d_tooltip: "§YВсе территории на вашем родном континенте, нацкорки и претензии будут аннексированны. \nВсё прочее раздробленно на марионетки. \n\nВы также получите их флот, ресурсы и репарации§!"
  ai_capitulate_message: "Соглашение о прекращении огня"
+ 
+ ai_capitulate_cic_transfer_idea: "Военные репарации"
+ ai_capitulate_integrated_cic_transfer_idea: "Сокращенные военные репарации"
  
  HKS_decisions: "HKS Mp"
  HKS_decisions_desc: "Сейчас тулпак у [?global.toolpack_owner.GetName]"
@@ -45,11 +53,25 @@
  
  NORDIC_annex_all: "Полное объединение"
  
+ horst_host_country_name: "Хост"
+ 
  fast_conference_name: "Быстрые конференции"
  fast_conference_on_text: "Включены"
- fast_conference_on_text_desc: "Соглашение о прекращении огня"
+ fast_conference_on_text_desc: "Быстрые конференции помогают не ждать капитуляции каждого бота или разделение на 100 марионеток. Теперь это происходит в автоматическом режиме при выборе соответсвующего решения. Привычные мирные конференции останутся для альянсов, мажоров, раздела с союзником и т.д."
  fast_conference_off_text: "Выключены"
- fast_conference_off_text_desc: "Соглашение о прекращении огня"
+ fast_conference_off_text_desc: "Быстрые конференции выключены"
+ 
+ sooo_optimisation_name: "Оптимизация"
+ sooo_optimisation_on_text: "Включена"
+ sooo_optimisation_on_text_desc: "SOO Optimization мод. При включении слабые страны Южной Америки, Азии, Африки, Центральной Америки получат нацдух на уменьшение войск и неучастие в мировой политике"
+ sooo_optimisation_off_text: "Выключена"
+ sooo_optimisation_off_text_desc: "SOO Optimization мод выключен, General_ZaGojev может спать спокойно"
+ sooo_optimisation_hard_text: "Сильная оптимизация"
+ sooo_optimisation_hard_text_desc: "Делает неигровой Центро-Южную Америку, Тибетский регион и прочее. Мелкие страны не в европе аннексятся под большие. Осторожно, это может сказаться на геймплей на некоторых странах и не желательно в бльших мп"
+ 
+ sooo_ai_to_player_name: "Я игрок!"
+ sooo_game_speed_balance_name: "Оптимизация ботов"
+ sooo_non_played_country_name: "Неигровая территория"
  
  hks_specura_min_name: "Минимальная численность спецназа"
  min_sp_10000_text: "10000 батальонов"

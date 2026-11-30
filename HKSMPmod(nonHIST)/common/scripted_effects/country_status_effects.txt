@@ -51,12 +51,12 @@ calculate_custom_statuses_effect = {
     
     # НАХОДИМ ЛИМИТЫ -----------------------------------------------------------
     set_variable = { global.supermajor_threshold_up = global.max_factories_var }
-    multiply_variable = { global.supermajor_threshold_up = 0.5 }
+    multiply_variable = { global.supermajor_threshold_up = 0.6 }
     set_variable = { global.major_threshold_up = global.max_factories_var }
     multiply_variable = { global.major_threshold_up = 0.3 }
     
     set_variable = { global.supermajor_threshold_down = global.max_factories_var }
-    multiply_variable = { global.supermajor_threshold_down = 0.4 }
+    multiply_variable = { global.supermajor_threshold_down = 0.45 }
     set_variable = { global.major_threshold_down = global.max_factories_var }
     multiply_variable = { global.major_threshold_down = 0.2 }
 
@@ -121,6 +121,7 @@ calculate_custom_statuses_effect = {
                 is_subject = no                                                   # <-- ЗАПРЕТ ДЛЯ СУБЪЕКТОВ
                 check_variable = { f_temp > global.supermajor_threshold_up }
                 has_country_flag = custom_status_major
+				NOT = { has_country_flag = custom_status_supermajor }
             }
             clr_country_flag = custom_status_major
             set_country_flag = custom_status_supermajor
@@ -131,6 +132,7 @@ calculate_custom_statuses_effect = {
                 is_subject = no                                                   # <-- ЗАПРЕТ ДЛЯ СУБЪЕКТОВ
                 check_variable = { f_temp < global.supermajor_threshold_down }
                 has_country_flag = custom_status_supermajor
+				NOT = { has_country_flag = custom_status_major }
             }
             clr_country_flag = custom_status_supermajor
             set_country_flag = custom_status_major
@@ -141,6 +143,7 @@ calculate_custom_statuses_effect = {
                 is_subject = no                                                   # <-- ЗАПРЕТ ДЛЯ СУБЪЕКТОВ
                 check_variable = { f_temp > global.major_threshold_up }
                 has_country_flag = custom_status_minor
+				NOT = { has_country_flag = custom_status_major }
             }
             clr_country_flag = custom_status_minor
             set_country_flag = custom_status_major
@@ -151,10 +154,23 @@ calculate_custom_statuses_effect = {
                 is_subject = no                                                   # <-- ЗАПРЕТ ДЛЯ СУБЪЕКТОВ
                 check_variable = { f_temp < global.major_threshold_down }
                 has_country_flag = custom_status_major
+				NOT = { has_country_flag = custom_status_minor }
             }
             clr_country_flag = custom_status_major
             set_country_flag = custom_status_minor
             news_event = { id = country_status_events.4 days = 4 }
+        }
+		if = {                                                               # Напоминаем минорам что они миноры)))
+            limit = { 
+				NOT = { 
+					OR = {
+						has_country_flag = custom_status_minor 
+						has_country_flag = custom_status_major 
+						has_country_flag = custom_status_supermajor 
+					}
+				}
+			}
+            set_country_flag = custom_status_minor
         }
     }
 	

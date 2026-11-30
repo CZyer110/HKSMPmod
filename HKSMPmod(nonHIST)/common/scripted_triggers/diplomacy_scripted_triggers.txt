@@ -130,6 +130,13 @@ DIPLOMACY_WAR_ENABLE_TRIGGER = {
 									is_ai = no
 								}
 						}
+						FROM = {
+								any_allied_country = {
+									is_in_faction_with = PREV
+									OR = { has_country_flag = custom_status_supermajor has_country_flag = custom_status_major}
+									is_ai = no
+								}
+						}
 						any_country = {
 							OR = { has_country_flag = custom_status_supermajor has_country_flag = custom_status_major}
 							is_ai = no
@@ -157,6 +164,13 @@ DIPLOMACY_WAR_ENABLE_TRIGGER = {
 						FROM = {
 								is_subject = yes
 								overlord = {
+									OR = { has_country_flag = custom_status_supermajor has_country_flag = custom_status_major}
+									is_ai = yes
+								}
+						}
+						FROM = {
+								any_allied_country = {
+									is_in_faction_with = PREV
 									OR = { has_country_flag = custom_status_supermajor has_country_flag = custom_status_major}
 									is_ai = yes
 								}
@@ -221,6 +235,13 @@ DIPLOMACY_WAR_ENABLE_TRIGGER = {
 									is_ai = no
 								}
 						}
+						FROM = {
+								any_allied_country = {
+									is_in_faction_with = PREV
+									has_country_flag = custom_status_minor
+									is_ai = no
+								}
+						}
 						any_country = {
 							has_country_flag = custom_status_minor
 							is_ai = no
@@ -263,6 +284,13 @@ DIPLOMACY_WAR_ENABLE_TRIGGER = {
 					FROM = {
 						is_subject = yes
 						overlord = {
+							has_country_flag = custom_status_minor
+							is_ai = yes
+						}
+					}
+					FROM = {
+						any_allied_country = {
+							is_in_faction_with = PREV
 							has_country_flag = custom_status_minor
 							is_ai = yes
 						}

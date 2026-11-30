@@ -8,6 +8,7 @@ on_actions = {
 						rule = hks_fast_conference
 						option = fast_conference_on
 					}
+					NOT = { has_global_flag = ai_event_active } # Нет такого ивента у других
                     ROOT = {
                         is_ai = no                          # Победитель — игрок
                         any_war_score > 0       			# Есть вклад
@@ -45,8 +46,10 @@ on_actions = {
                     }
                 }
 				# Запускаем событие для игрока
+				set_global_flag = ai_event_active
                 ROOT = { 
 					save_event_target_as = boss_country 
+					every_owned_state = { set_state_flag = ai_boss_states }
 					country_event = { id = ai_capitulate.1 }
 				}
                 FROM = {
@@ -73,6 +76,19 @@ on_actions = {
     }
     on_startup = {
         effect = {
+			every_country = { # Законы оккупации
+				if = {
+					limit = { has_government = democratic }
+					set_occupation_law = autonomous_occupation
+				}
+				else_if = {
+					limit = { has_government = communism }
+					set_occupation_law = liberate_workers_occupation
+				}
+				else = {
+					set_occupation_law = foreign_civilian_oversight
+				}
+			}
 			every_country = {
 				limit = {
 					OR = {

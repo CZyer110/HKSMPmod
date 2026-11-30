@@ -1,7 +1,7 @@
 horst_host_country = {
-	name = "1host"
-	group = "host_tool"
-	icon = "GFX_volunteers"
+	name = horst_host_country_name
+	group = hks_rules
+	icon = "GFX_decision_eng_trade_unions_demand"
 	default = {
 		name = GER
 		text = "GER_fascism"
@@ -166,7 +166,7 @@ horst_host_country = {
 hks_fast_conference = {
 	name = fast_conference_name
 	group = hks_rules
-	icon = "GFX_volunteers"
+	icon = "GFX_decision_generic_decision"
 	default = {
 		name = fast_conference_on
 		text = fast_conference_on_text
@@ -178,10 +178,30 @@ hks_fast_conference = {
 		desc = fast_conference_off_text_desc
 	}
 }
+hks_sooo_optimisation = {
+	name = sooo_optimisation_name
+	group = hks_rules
+	icon = "GFX_decision_RAJ_famine"
+	default = {
+		name = sooo_optimisation_on
+		text = sooo_optimisation_on_text
+		desc = sooo_optimisation_on_text_desc
+	}
+	option = {
+		name = sooo_optimisation_hard
+		text = sooo_optimisation_hard_text
+		desc = sooo_optimisation_hard_text_desc
+	}
+	option = {
+		name = sooo_optimisation_off
+		text = sooo_optimisation_off_text
+		desc = sooo_optimisation_off_text_desc
+	}
+}
 hks_specura_min = {
 	name = hks_specura_min_name
 	group = hks_rules
-	icon = "GFX_volunteers"
+	icon = "GFX_decision_generic_intelligence_operation"
 	option = {
 		name = min_sp_10000
 		text = min_sp_10000_text
@@ -212,7 +232,7 @@ hks_specura_min = {
 hks_specura_base_percent = {
 	name = hks_specura_base_percent_name
 	group = hks_rules
-	icon = "GFX_volunteers"
+	icon = "GFX_decision_generic_intelligence_operation"
 	option = {
 		name = base_percent_sp_10
 		text = base_percent_sp_10_text

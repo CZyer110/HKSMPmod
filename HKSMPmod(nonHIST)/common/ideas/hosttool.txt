@@ -5,6 +5,68 @@ ideas = {
 				production_factory_start_efficiency_factor = 1.2 
 			}
 		}
+		sooo_game_speed_balance = {
+			name = sooo_game_speed_balance_name
+			picture = jap_supremacy_of_will
+
+			removal_cost = -1
+			
+			modifier = {
+				ai_get_ally_desire_factor = -200
+                ai_join_ally_desire_factor = -200
+                join_faction_tension = 0.5
+				conscription = -1
+				#political_power_factor = -2.5
+				industrial_capacity_dockyard = -2.5
+				industrial_capacity_factory = -2.5
+				production_factory_max_efficiency_factor = -3
+				line_change_production_efficiency_factor = -1
+				production_factory_start_efficiency_factor = 0
+				custom_modifier_tooltip = BUL_army_restrictions_mobilization_law_tt
+			}
+		}
+		sooo_non_played_country = {
+			name = sooo_non_played_country_name
+			picture = jap_supremacy_of_will
+
+			removal_cost = -1
+			
+			modifier = {
+				ai_get_ally_desire_factor = -2000
+                ai_join_ally_desire_factor = -2000
+                join_faction_tension = 1
+				conscription = -1
+				political_power_factor = -2.5
+				industrial_capacity_dockyard = -2.5
+				industrial_capacity_factory = -2.5
+				production_factory_max_efficiency_factor = -3
+				line_change_production_efficiency_factor = -1
+				production_factory_start_efficiency_factor = 0
+				enemy_justify_war_goal_time = 1000
+				production_speed_buildings_factor = -2.5
+				custom_modifier_tooltip = BUL_army_restrictions_mobilization_law_tt
+			}
+		}
+		ai_capitulate_cic_transfer_idea = {
+			picture = ARG_political_corruption_modifier
+			available = {
+				is_subject = yes
+			}
+
+			modifier = {
+				cic_to_overlord_factor = 0.5   # 50% гражданских заводов
+			}
+		}
+		ai_capitulate_integrated_cic_transfer_idea = {
+			picture = ARG_political_corruption_modifier
+			available = {
+				is_subject = yes
+			}
+
+			modifier = {
+				cic_to_overlord_factor = 0.25   # 50% гражданских заводов
+			}
+		}
 		debuff_tanks_idea = { 
 			equipment_bonus = { 
 				heavy_tank_chassis = { instant = yes build_cost_ic = 0.5 } 

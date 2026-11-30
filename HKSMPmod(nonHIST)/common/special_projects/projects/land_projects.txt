@@ -235,7 +235,7 @@ sp_land_land_cruiser = {
 	
 	prototype_time = sp_time.prototype.short
 
-	complexity = sp_complexity.small
+	complexity = sp_complexity.medium
 
 	breakthrough_cost = {
 		specialization_land = 2

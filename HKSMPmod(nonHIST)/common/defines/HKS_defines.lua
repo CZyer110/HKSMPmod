@@ -1,3 +1,5 @@
+NDefines.NGame.GAME_SPEED_SECONDS = { 0.8, 0.2, 0.1, 0.05, 0.0 }
+NDefines.NFactions.FACTION_INITIATIVE_CHANGE_RULE_COST = 0
 NDefines.NMilitary.BASE_DIVISION_BRIGADE_GROUP_COST = 1
 NDefines.NMilitary.BASE_DIVISION_BRIGADE_CHANGE_COST = 1
 NDefines.NMilitary.BASE_DIVISION_SUPPORT_SLOT_COST = 1
@@ -17,6 +19,7 @@ NDefines.NProduction.RAILWAY_GUN_MAX_MIL_FACTORIES_PER_LINE = 10
 NDefines.NOperatives.AGENCY_CREATION_FACTORIES = 0
 NDefines.NGame.LAG_DAYS_FOR_LOWER_SPEED = 1000
 NDefines.NGame.LAG_DAYS_FOR_PAUSE = 1100
+NDefines.NGame.MESSAGE_TIMEOUT_DAYS = 5
 NDefines.NMilitary.LAND_EQUIPMENT_BASE_COST = 1	-- Cost in XP to upgrade a piece of equipment one level is base + ( total levels * ramp )
 NDefines.NMilitary.LAND_EQUIPMENT_RAMP_COST = 1
 NDefines.NMilitary.NAVAL_EQUIPMENT_BASE_COST = 1

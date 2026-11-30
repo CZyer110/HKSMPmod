@@ -48,7 +48,7 @@ HKS_decisions = {
 			air_experience = 10
 		}	
 	}
-	HKS_interface = { 
+	HKS_interface = {
 		icon = GFX_decision_generic_industry
 		available = {
 		}
@@ -66,5 +66,25 @@ HKS_decisions = {
 		complete_effect = {
 			set_country_flag = show_industry_ranking
 		}	
+	}
+	sooo_ai_to_player = {
+		name = sooo_ai_to_player_name
+		icon = GFX_decision_eng_trade_unions_demand
+		visible = {
+			is_ai = no
+			has_idea = sooo_game_speed_balance
+		}
+		available = {
+			is_ai = no
+			has_idea = sooo_game_speed_balance
+		}
+
+		complete_effect = {
+			remove_ideas = sooo_game_speed_balance
+			set_rule = { #DLC
+				can_not_declare_war = no
+			}
+			country_lock_all_division_template = no	
+		}
 	}
 }
