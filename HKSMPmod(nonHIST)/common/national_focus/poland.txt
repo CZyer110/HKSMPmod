@@ -25,7 +25,7 @@ focus_tree = {
 		icon = GFX_focus_POL_the_four_year_plan
 		x = 2
 		y = 0
-		cost = 5
+		cost = 2.5
 
 		ai_will_do = {
 			factor = 10
@@ -56,7 +56,7 @@ focus_tree = {
 		prerequisite = { focus = POL_the_four_year_plan }
 		x = 2
 		y = 1
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 10
@@ -86,7 +86,7 @@ focus_tree = {
 		prerequisite = { focus = POL_the_four_year_plan }
 		x = 4
 		y = 1
-		cost = 5
+		cost = 2.5
 
 		ai_will_do = {
 			factor = 10
@@ -193,7 +193,7 @@ focus_tree = {
 		x = 2
 		y = 1
 		relative_position_id = POL_central_region_strategy
-		cost = 5
+		cost = 2.5
 
 		ai_will_do = {
 			factor = 10
@@ -284,7 +284,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = POL_expansion_of_new_towns
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 10
@@ -354,7 +354,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = POL_start_central_industrial_region
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 10
@@ -438,7 +438,7 @@ focus_tree = {
 		x = 2
 		y = 1
 		relative_position_id = POL_expansion_of_new_towns
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 10
@@ -481,6 +481,7 @@ focus_tree = {
 		prerequisite = { focus = POL_expansion_of_new_towns }
 	
 		available = {
+		    date > 1938.1.1
 			if = {
 				limit = { amount_research_slots > 3 }
 				num_of_owned_factories > 50
@@ -523,7 +524,7 @@ focus_tree = {
 		x = -2
 		y = 1
 		relative_position_id = POL_additional_research_slot2
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 10
@@ -555,7 +556,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = POL_additional_research_slot2
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 10
@@ -577,7 +578,7 @@ focus_tree = {
 		prerequisite = { focus = POL_the_four_year_plan }
 		x = 0
 		y = 1
-		cost = 10 #maybe 20?
+		cost = 5 #maybe 20?
 
 		ai_will_do = {
 			factor = 10
@@ -655,7 +656,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = POL_fill_the_railways_gaps
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 10
@@ -687,7 +688,7 @@ focus_tree = {
 		x = 2
 		y = 1
 		relative_position_id = POL_fill_the_railways_gaps
-		cost = 10
+		cost = 5
 
 		available = {
 			
@@ -719,7 +720,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = POL_central_defence_of_poland
-		cost = 5
+		cost = 2.5
 
 		available = {
 			
@@ -776,7 +777,7 @@ focus_tree = {
 		x = -1
 		y = 2
 		relative_position_id = POL_fill_the_railways_gaps
-		cost = 10
+		cost = 5
 
 		cancelable = no
 
@@ -838,7 +839,7 @@ focus_tree = {
 		x = 0
 		y = 2
 		relative_position_id = POL_national_defence_fund
-		cost = 10
+		cost = 5
 
 		available = {
 			
@@ -1031,7 +1032,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = POL_invest_in_the_old_polish_region
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 10
@@ -1151,7 +1152,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = POL_modernize_congressional_factories
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 10
@@ -1250,7 +1251,7 @@ focus_tree = {
 		
 		x = 23
 		y = 0
-		cost = 5
+		cost = 2.5
 
 		ai_will_do = {
 			factor = 5
@@ -1279,7 +1280,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = POL_prepare_for_the_next_war
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 10
@@ -1329,7 +1330,7 @@ focus_tree = {
 		x = -3
 		y = 1
 		relative_position_id = POL_standardisation_of_equipment
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 10
@@ -1362,7 +1363,7 @@ focus_tree = {
 		x = -3
 		y = 1
 		relative_position_id = POL_army_modernisation
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 10
@@ -1389,7 +1390,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = POL_army_modernisation
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 10
@@ -1416,7 +1417,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = POL_modernising_the_cavalry
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 10
@@ -1443,7 +1444,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = POL_study_foreign_tanks
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 10
@@ -1470,7 +1471,7 @@ focus_tree = {
 		x = 3
 		y = 1
 		relative_position_id = POL_army_modernisation
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 10
@@ -1497,7 +1498,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = POL_army_modernisation
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 10
@@ -1525,7 +1526,7 @@ focus_tree = {
 		x = 4
 		y = 1
 		relative_position_id = POL_study_foreign_tanks
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 10
@@ -1547,7 +1548,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = POL_attract_foreign_motors
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 10
@@ -1646,7 +1647,7 @@ focus_tree = {
 		
 		x = 3
 		y = 1
-		cost = 5
+		cost = 2.5
 
 		ai_will_do = {
 			factor = 1
@@ -1694,7 +1695,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = POL_air_base_expansion
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 10
@@ -1739,7 +1740,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = POL_air_base_expansion
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 10
@@ -1765,7 +1766,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = POL_air_innovations
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 10
@@ -1808,7 +1809,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = POL_air_innovations
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 10
@@ -1858,7 +1859,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = POL_heavy_fighter_concept
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 10
@@ -1902,7 +1903,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = POL_heavy_fighter_concept
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 10
@@ -1945,7 +1946,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = POL_light_bomber_focus
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 10
@@ -2009,7 +2010,7 @@ focus_tree = {
 		
 		x = 49
 		y = 0
-		cost = 10
+		cost = 2.5
 
 		ai_will_do = {
 			factor = 10
@@ -2069,7 +2070,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = POL_complete_april_constitution
-		cost = 5
+		cost = 2.5
 
 		ai_will_do = {
 			factor = 10
@@ -2092,7 +2093,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = POL_polish_militarism
-		cost = 5
+		cost = 2.5
 
 		ai_will_do = {
 			factor = 10
@@ -2114,7 +2115,7 @@ focus_tree = {
 		x = 4
 		y = 1
 		relative_position_id = POL_consolidate_sanation_government
-		cost = 5
+		cost = 2.5
 
 		ai_will_do = {
 			factor = 10
@@ -2159,7 +2160,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = POL_the_castle
-		cost = 5
+		cost = 2.5
 
 		ai_will_do = {
 			factor = 10
@@ -2198,7 +2199,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = POL_eliminate_socialist_parties
-		cost = 5
+		cost = 2.5
 
 		ai_will_do = {
 			factor = 10
@@ -2232,7 +2233,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = POL_the_castle
-		cost = 5
+		cost = 2.5
 
 		ai_will_do = {
 			factor = 10
@@ -2279,7 +2280,7 @@ focus_tree = {
 		x = 0
 		y = 4
 		relative_position_id = POL_the_castle
-		cost = 5
+		cost = 2.5
 
 		ai_will_do = {
 			factor = 10
@@ -2315,7 +2316,7 @@ focus_tree = {
 		x = -4
 		y = 1
 		relative_position_id = POL_consolidate_sanation_government
-		cost = 5
+		cost = 2.5
 
 		ai_will_do = {
 			factor = 10
@@ -2348,7 +2349,7 @@ focus_tree = {
 		x = -2
 		y = 2
 		relative_position_id = POL_the_sanation_left
-		cost = 5
+		cost = 2.5
 
 		ai_will_do = {
 			factor = 10
@@ -2388,7 +2389,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = POL_the_sanation_left
-		cost = 5
+		cost = 2.5
 
 		ai_will_do = {
 			factor = 10
@@ -2422,7 +2423,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = POL_the_sanation_left
-		cost = 5
+		cost = 2.5
 
 		ai_will_do = {
 			factor = 10
@@ -2452,7 +2453,7 @@ focus_tree = {
 		x = 0
 		y = 2
 		relative_position_id = POL_the_sanation_left
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 10
@@ -2480,7 +2481,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = POL_the_left_chairman
-		cost = 5
+		cost = 2.5
 
 		ai_will_do = {
 			factor = 10
@@ -2509,7 +2510,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = POL_common_organization_of_society
-		cost = 5
+		cost = 2.5
 		
 		available = {
 			has_government = neutrality
@@ -2553,7 +2554,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = POL_consolidate_sanation_government
-		cost = 5
+		cost = 2.5
 
 		ai_will_do = {
 			factor = 10
@@ -2587,7 +2588,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = POL_the_sanation_right
-		cost = 5
+		cost = 2.5
 
 		ai_will_do = {
 			factor = 10
@@ -2620,7 +2621,7 @@ focus_tree = {
 		x = 2
 		y = 2
 		relative_position_id = POL_the_sanation_right
-		cost = 5
+		cost = 2.5
 
 		ai_will_do = {
 			factor = 10
@@ -2655,7 +2656,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = POL_the_sanation_right
-		cost = 5
+		cost = 2.5
 
 		ai_will_do = {
 			factor = 10
@@ -2688,7 +2689,7 @@ focus_tree = {
 		x = 0
 		y = 2
 		relative_position_id = POL_the_sanation_right
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 10
@@ -2716,7 +2717,7 @@ focus_tree = {
 		x = 0
 		y = 2
 		relative_position_id = POL_second_man_of_the_state
-		cost = 10
+		cost = 5
 		
 		available = {
 			has_government = neutrality
@@ -2761,7 +2762,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = POL_ozon
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 10
@@ -2789,7 +2790,7 @@ focus_tree = {
 		x = 1
 		y = 2
 		relative_position_id = POL_polish_revanchism
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 10
@@ -2866,7 +2867,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = POL_polish_revanchism
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 10
@@ -2893,7 +2894,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = POL_pan_slavic_revanchism
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 10
@@ -2923,7 +2924,7 @@ focus_tree = {
 		x = -1
 		y = 2
 		relative_position_id = POL_pan_slavic_revanchism
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 10
@@ -2951,7 +2952,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = POL_baltic_ultimatums
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 10
@@ -2996,7 +2997,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = POL_dissolve_the_bbwr
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 10
@@ -3148,7 +3149,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = POL_baltic_security
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 10
@@ -3222,7 +3223,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = POL_baltic_security
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 10
@@ -3415,7 +3416,7 @@ focus_tree = {
 		x = 0
 		y = 2
 		relative_position_id = POL_baltic_security
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 10
@@ -3465,7 +3466,7 @@ focus_tree = {
 		x = -14
 		y = 1
 		relative_position_id = POL_complete_april_constitution
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 10
@@ -3510,7 +3511,7 @@ focus_tree = {
 		x = 4
 		y = 1
 		relative_position_id = POL_plan_west
-		cost = 10
+		cost = 5
 		
 		available = {
 			NOT = { has_completed_focus = POL_complete_plan_west }
@@ -3584,7 +3585,7 @@ focus_tree = {
 		x = 2
 		y = 1
 		relative_position_id = POL_plan_west
-		cost = 10
+		cost = 5
 		
 		available = {
 			NOT = { has_completed_focus = POL_complete_plan_west }
@@ -3613,7 +3614,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = POL_the_prusya_line
-		cost = 10
+		cost = 5
 		
 		available = {
 			NOT = { has_completed_focus = POL_complete_plan_west }
@@ -3669,7 +3670,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = POL_the_prusya_line
-		cost = 10
+		cost = 5
 		
 		available = {
 			NOT = { has_completed_focus = POL_complete_plan_west }
@@ -3723,7 +3724,7 @@ focus_tree = {
 		x = 3
 		y = 1
 		relative_position_id = POL_the_prusya_line
-		cost = 10
+		cost = 5
 		
 		available = {
 			NOT = { has_completed_focus = POL_complete_plan_west }
@@ -3811,7 +3812,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = POL_plan_west
-		cost = 10
+		cost = 5
 		
 		available = {
 			NOT = { has_completed_focus = POL_complete_plan_west }
@@ -3841,7 +3842,7 @@ focus_tree = {
 		x = 1
 		y = 2
 		relative_position_id = POL_plan_west
-		cost = 10
+		cost = 5
 		
 		available = {
 			NOT = { has_completed_focus = POL_complete_plan_west }
@@ -3905,7 +3906,7 @@ focus_tree = {
 		x = 6
 		y = 1
 		relative_position_id = POL_plan_west
-		cost = 10
+		cost = 5
 
 		available = {
 			NOT = { has_completed_focus = POL_complete_plan_west }
@@ -4034,7 +4035,7 @@ focus_tree = {
 		x = -16
 		y = 1
 		relative_position_id = POL_complete_april_constitution
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 10
@@ -4077,7 +4078,7 @@ focus_tree = {
 		x = -2
 		y = 1
 		relative_position_id = POL_plan_east
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 10
@@ -4104,7 +4105,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = POL_eastern_conscripts
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 10
@@ -4152,7 +4153,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = POL_eastern_conscripts
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 10
@@ -4200,7 +4201,7 @@ focus_tree = {
 		x = -4
 		y = 1
 		relative_position_id = POL_plan_east
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 10
@@ -4342,7 +4343,7 @@ focus_tree = {
 		x = -6
 		y = 1
 		relative_position_id = POL_plan_east
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 10
@@ -4446,7 +4447,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = POL_fortification_of_belarus
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 10
@@ -4514,7 +4515,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = POL_plan_east
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 10
@@ -4588,7 +4589,7 @@ focus_tree = {
 		x = 1
 		y = 2
 		relative_position_id = POL_plan_east
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 10
@@ -4612,7 +4613,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = POL_camp_of_national_unity
-		cost = 5
+		cost = 2.5
 		mutually_exclusive = { focus = POL_polish_revanchism focus = POL_baltic_security }
 		allow_branch = {
 			if = {
@@ -4662,7 +4663,7 @@ focus_tree = {
 		x = 2
 		y = 1
 		relative_position_id = POL_align_with_the_west
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 10
@@ -4732,7 +4733,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = POL_join_allies
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 10
@@ -4825,7 +4826,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = POL_align_with_the_west
-		cost = 5
+		cost = 2.5
 
 		ai_will_do = {
 			factor = 10
@@ -4883,7 +4884,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = POL_lithuanian_ultimatum
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 10
@@ -4976,7 +4977,7 @@ focus_tree = {
 		x = -2
 		y = 1
 		relative_position_id = POL_align_with_the_west
-		cost = 5
+		cost = 2.5
 		will_lead_to_war_with = LIT
 
 		ai_will_do = {
@@ -5089,7 +5090,7 @@ focus_tree = {
 
 		x = 61
 		y = 0
-		cost = 10
+		cost = 5
 		
 		allow_branch = {
 			if = {
@@ -5172,7 +5173,7 @@ focus_tree = {
 
 		x = 0
 		y = 1
-		cost = 10
+		cost = 5
 
 		available = {
 		}
@@ -5258,7 +5259,7 @@ focus_tree = {
 
 		x = -1
 		y = 1
-		cost = 5
+		cost = 2.5
 
 		available = {
 			OR = {
@@ -5315,7 +5316,7 @@ focus_tree = {
 
 		x = 1
 		y = 1
-		cost = 5
+		cost = 2.5
 
 		available = {
 			NOT = {
@@ -5373,7 +5374,7 @@ focus_tree = {
 
 		x = 3
 		y = 1
-		cost = 5
+		cost = 2.5
 
 		available = {
 			NOT = {
@@ -5431,7 +5432,7 @@ focus_tree = {
 
 		x = 1
 		y = 1
-		cost = 5
+		cost = 2.5
 
 		available = {
 			OR = {
@@ -5470,7 +5471,7 @@ focus_tree = {
 
 		x = -1
 		y = 1
-		cost = 5
+		cost = 2.5
 
 		available = {
 			OR = {
@@ -5511,7 +5512,7 @@ focus_tree = {
 
 		x = -3
 		y = 1
-		cost = 5
+		cost = 2.5
 
 		available = {
 			NOT = {
@@ -5569,7 +5570,7 @@ focus_tree = {
 
 		x = -1
 		y = 1
-		cost = 5
+		cost = 2.5
 
 		available = {
 			OR = {
@@ -5613,7 +5614,7 @@ focus_tree = {
 
 		x = 1
 		y = 1
-		cost = 5
+		cost = 2.5
 
 		available = {
 			OR = {
@@ -5691,7 +5692,7 @@ focus_tree = {
 
 		x = -2
 		y = 2
-		cost = 10
+		cost = 5
 
 		available = {
 			custom_trigger_tooltip = {
@@ -5753,7 +5754,7 @@ focus_tree = {
 
 		x = 2
 		y = 1
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 2.5
@@ -5807,7 +5808,7 @@ focus_tree = {
 
 		x = 1
 		y = 1
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 2.5
@@ -5839,7 +5840,7 @@ focus_tree = {
 		dynamic = yes
 		x = -2
 		y = 1
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 2.5
@@ -5916,7 +5917,7 @@ focus_tree = {
 
 		x = 0
 		y = 1
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 2.5
@@ -5953,7 +5954,7 @@ focus_tree = {
 
 		x = 2
 		y = 1
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 2.5
@@ -6046,7 +6047,7 @@ focus_tree = {
 
 		x = 1
 		y = 1
-		cost = 10
+		cost = 5
 
 		mutually_exclusive = { focus = POL_greater_polish_SSR }
 
@@ -6078,7 +6079,7 @@ focus_tree = {
 
 		x = 3
 		y = 1
-		cost = 10
+		cost = 5
 
 		mutually_exclusive = { focus = POL_com_independence }
 
@@ -6187,7 +6188,7 @@ focus_tree = {
 
 		x = 0
 		y = 1
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 2.5
@@ -6250,7 +6251,7 @@ focus_tree = {
 
 		x = 0
 		y = 3
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 2.5
@@ -6274,7 +6275,7 @@ focus_tree = {
 
 		x = 1
 		y = 1
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 2.5
@@ -6299,7 +6300,7 @@ focus_tree = {
 
 		x = -3
 		y = 1
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 10
@@ -6368,7 +6369,7 @@ focus_tree = {
 
 		x = 0
 		y = 2
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 10
@@ -6394,7 +6395,7 @@ focus_tree = {
 
 		x = -1
 		y = 1
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 10
@@ -6429,7 +6430,7 @@ focus_tree = {
 
 		x = 0
 		y = 2
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 10
@@ -6486,7 +6487,7 @@ focus_tree = {
 
 		x = -1
 		y = 1
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 10
@@ -6564,7 +6565,7 @@ focus_tree = {
 
 		x = 1
 		y = 1
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 2.5
@@ -6699,7 +6700,7 @@ focus_tree = {
 
 		x = 0
 		y = 2
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 2.5
@@ -6739,7 +6740,7 @@ focus_tree = {
 
 		x = -1
 		y = 1
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 2.5
@@ -6763,7 +6764,7 @@ focus_tree = {
 
 		x = 0
 		y = 2
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 2.5
@@ -6942,7 +6943,7 @@ focus_tree = {
 
 		x = -1
 		y = 1
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 2.5
@@ -6983,7 +6984,7 @@ focus_tree = {
 
 		x = 0
 		y = 1
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 2.5
@@ -7037,7 +7038,7 @@ focus_tree = {
 
 		x = 1
 		y = 1
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 2.5
@@ -7245,7 +7246,7 @@ focus_tree = {
 
 		x = 2
 		y = 2
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 2.5
@@ -7274,7 +7275,7 @@ focus_tree = {
 
 		x = 0
 		y = 1
-		cost = 10
+		cost = 5
 		
 		available = { has_civil_war = no }
 
@@ -7317,7 +7318,7 @@ focus_tree = {
 
 		x = -2
 		y = 1
-		cost = 5
+		cost = 2.5
 
 		ai_will_do = {
 			factor = 2.5
@@ -7341,7 +7342,7 @@ focus_tree = {
 
 		x = -5
 		y = 1
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 2.5
@@ -7368,7 +7369,7 @@ focus_tree = {
 
 		x = 1
 		y = 1
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 2.5
@@ -7390,7 +7391,7 @@ focus_tree = {
 
 		x = -1
 		y = 1
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 2.5
@@ -7414,7 +7415,7 @@ focus_tree = {
 
 		x = -1
 		y = 1
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 2.5
@@ -7474,7 +7475,7 @@ focus_tree = {
 
 		x = -2
 		y = 2
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 2.5
@@ -7501,7 +7502,7 @@ focus_tree = {
 
 		x = 1
 		y = 1
-		cost = 10
+		cost = 5
 
 		available = {
 			is_subject = no 
@@ -7538,7 +7539,7 @@ focus_tree = {
 
 		x = 1
 		y = 1
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 2.5
@@ -7564,7 +7565,7 @@ focus_tree = {
 
 		x = -1
 		y = 1
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 2.5
@@ -7725,7 +7726,7 @@ focus_tree = {
 
 		x = -8
 		y = 1
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 2.5
@@ -7760,7 +7761,7 @@ focus_tree = {
 
 		x = -1
 		y = 1
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 2.5
@@ -7800,7 +7801,7 @@ focus_tree = {
 
 		x = -1
 		y = 1
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 2.5
@@ -7887,7 +7888,7 @@ focus_tree = {
 
 		x = 1
 		y = 1
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 2.5
@@ -8010,7 +8011,7 @@ focus_tree = {
 
 		x = 0
 		y = 1
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 2.5
@@ -8089,7 +8090,7 @@ focus_tree = {
 
 		x = -1
 		y = 1
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 2.5
@@ -8183,7 +8184,7 @@ focus_tree = {
 
 		x = 1
 		y = 1
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 2.5
@@ -8227,7 +8228,7 @@ focus_tree = {
 
 		x = 1
 		y = 1
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 2.5
@@ -8329,7 +8330,7 @@ focus_tree = {
 
 		x = 2
 		y = 1
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 2.5
@@ -8418,7 +8419,7 @@ focus_tree = {
 
 		x = 0
 		y = 1
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 2.5
@@ -8453,7 +8454,7 @@ focus_tree = {
 
 		x = -1
 		y = 1
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 2.5
@@ -8516,7 +8517,7 @@ focus_tree = {
 
 		x = 1
 		y = 1
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 2.5
@@ -8579,7 +8580,7 @@ focus_tree = {
 
 		x = 1
 		y = 1
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 2.5
@@ -8637,7 +8638,7 @@ focus_tree = {
 
 		x = 1
 		y = 1
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 2.5
@@ -8723,7 +8724,7 @@ focus_tree = {
 
 		x = 0
 		y = 2
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 2.5
@@ -8806,7 +8807,7 @@ focus_tree = {
 
 		x = 1
 		y = 1
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 2.5
@@ -8896,7 +8897,7 @@ focus_tree = {
 
 		x = -2
 		y = 1
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 2.5
@@ -8940,7 +8941,7 @@ focus_tree = {
 
 		x = 7
 		y = 1
-		cost = 10
+		cost = 5
 		offset = {
 			x = 2
 			y = 0
@@ -8989,7 +8990,7 @@ focus_tree = {
 
 		x = 0
 		y = 1
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 2.5
@@ -9096,7 +9097,7 @@ focus_tree = {
 
 		x = 0
 		y = 1
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 2.5
@@ -9205,7 +9206,7 @@ focus_tree = {
 
 		x = -1
 		y = 1
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 2.5
@@ -9316,7 +9317,7 @@ focus_tree = {
 
 		x = 1
 		y = 1
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 2.5
@@ -9409,7 +9410,7 @@ focus_tree = {
 
 		x = 1
 		y = 2
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 2.5
@@ -9456,7 +9457,7 @@ focus_tree = {
 
 		x = 0
 		y = 1
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 2.5
@@ -9481,7 +9482,7 @@ focus_tree = {
 
 		x = -1
 		y = 2
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 2.5
@@ -9542,7 +9543,7 @@ focus_tree = {
 
 		x = 0
 		y = 1
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 2.5
@@ -9572,7 +9573,7 @@ focus_tree = {
 
 		x = 0
 		y = 4
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 2.5
@@ -9652,7 +9653,7 @@ focus_tree = {
 
 		x = 0
 		y = 1
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 2.5
@@ -9678,7 +9679,7 @@ focus_tree = {
 
 		x = 0
 		y = 1
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 2.5
@@ -9701,7 +9702,7 @@ focus_tree = {
 
 		x = 0
 		y = 1
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 2.5
@@ -9757,7 +9758,7 @@ focus_tree = {
 
 		x = 0
 		y = 1
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 2.5
@@ -9815,7 +9816,7 @@ focus_tree = {
 
 		x = 0
 		y = 2
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 2.5
@@ -9897,7 +9898,7 @@ focus_tree = {
 
 		x = 1
 		y = 1
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 2.5
@@ -9928,7 +9929,7 @@ focus_tree = {
 
 		x = -1
 		y = 1
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 2.5
@@ -9952,7 +9953,7 @@ focus_tree = {
 
 		x = 0
 		y = 1
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 2.5
@@ -10007,7 +10008,7 @@ focus_tree = {
 
 		x = 2
 		y = 1
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 2.5
@@ -10059,7 +10060,7 @@ focus_tree = {
 
 		x = 0
 		y = 1
-		cost = 5
+		cost = 2.5
 
 		ai_will_do = {
 			factor = 2.5
@@ -10111,7 +10112,7 @@ focus_tree = {
 
 		x = 2
 		y = 1
-		cost = 5
+		cost = 2.5
 
 		ai_will_do = {
 			factor = 2.5
@@ -10184,7 +10185,7 @@ focus_tree = {
 
 		x = 1
 		y = 1
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 2.5
@@ -10284,7 +10285,7 @@ focus_tree = {
 
 		x = -1
 		y = 1
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 2.5
@@ -10331,7 +10332,7 @@ focus_tree = {
 
 		x = 1
 		y = 1
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 2.5
@@ -10412,7 +10413,7 @@ focus_tree = {
 
 		x = -1
 		y = 2
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 2.5
@@ -10467,7 +10468,7 @@ focus_tree = {
 
 		x = 0
 		y = 1
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 2.5
@@ -10638,7 +10639,7 @@ focus_tree = {
 
 		x = -3
 		y = 1
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 2.5
@@ -10692,7 +10693,7 @@ focus_tree = {
 
 		x = 0
 		y = 1
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 2.5
@@ -10727,7 +10728,7 @@ focus_tree = {
 
 		x = 2
 		y = 1
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 2.5
@@ -10758,7 +10759,7 @@ focus_tree = {
 
 		x = 0
 		y = 1
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 2.5
@@ -10866,7 +10867,7 @@ focus_tree = {
 
 		x = 0
 		y = 2
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 2.5
@@ -10899,7 +10900,7 @@ focus_tree = {
 
 		x = -1
 		y = 2
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 2.5
@@ -10970,7 +10971,7 @@ focus_tree = {
 
 		x = 0
 		y = 1
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 2.5
@@ -11053,7 +11054,7 @@ focus_tree = {
 
 		x = 1
 		y = 1
-		cost = 10
+		cost = 5
 		
 		available = {
 			any_other_country = {
@@ -11136,7 +11137,7 @@ focus_tree = {
 
 		x = 0
 		y = 1
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 2.5
@@ -11196,7 +11197,7 @@ focus_tree = {
 
 		x = -1
 		y = 1
-		cost = 10
+		cost = 5
 
 		mutually_exclusive = { focus = POL_pro_allied_government }
 
@@ -11223,7 +11224,7 @@ focus_tree = {
 
 		x = 0
 		y = 1
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 2.5
@@ -11326,7 +11327,7 @@ focus_tree = {
 
 		x = 0
 		y = 1
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 2.5
@@ -11394,7 +11395,7 @@ focus_tree = {
 
 		x = 2
 		y = 1
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 2.5
@@ -11504,7 +11505,7 @@ focus_tree = {
 				}
 			}
 		}
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 2.5
@@ -11539,7 +11540,7 @@ focus_tree = {
 
 		x = 1
 		y = 1
-		cost = 5
+		cost = 2.5
 
 		ai_will_do = {
 			factor = 10
@@ -11569,7 +11570,7 @@ focus_tree = {
 
 		x = 0
 		y = 1
-		cost = 5
+		cost = 2.5
 
 		ai_will_do = {
 			factor = 10
@@ -11600,7 +11601,7 @@ focus_tree = {
 
 		x = -1
 		y = 1
-		cost = 5
+		cost = 2.5
 
 		ai_will_do = {
 			factor = 10
@@ -11629,7 +11630,7 @@ focus_tree = {
 
 		x = 0
 		y = 1
-		cost = 5
+		cost = 2.5
 
 		ai_will_do = {
 			factor = 10
@@ -11659,7 +11660,7 @@ focus_tree = {
 
 		x = -1
 		y = 1
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 2.5
@@ -11692,7 +11693,7 @@ focus_tree = {
 
 		x = 1
 		y = 1
-		cost = 10
+		cost = 5
 		
 		available = {
 			fascism > 0.5
@@ -11734,7 +11735,7 @@ focus_tree = {
 
 		x = -1
 		y = 1
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 2.5
@@ -11783,7 +11784,7 @@ focus_tree = {
 
 		x = -2
 		y = 1
-		cost = 10
+		cost = 5
 		
 		available = {
 			is_subject = no
@@ -11825,7 +11826,7 @@ focus_tree = {
 
 		x = -1
 		y = 1
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 2.5
@@ -11894,7 +11895,7 @@ focus_tree = {
 
 		x = 87
 		y = 7
-		cost = 10
+		cost = 5
 		
 		offset = {
 			x = 2
@@ -11970,7 +11971,7 @@ focus_tree = {
 
 		x = 89
 		y = 7
-		cost = 10
+		cost = 5
 		
 		offset = {
 			x = 2
@@ -12033,7 +12034,7 @@ focus_tree = {
 
 		x = 0
 		y = 1
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 2.5
@@ -12060,7 +12061,7 @@ focus_tree = {
 
 		x = 0
 		y = 1
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 2.5
@@ -12136,7 +12137,7 @@ focus_tree = {
 
 		x = 0
 		y = 1
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 2.5
@@ -12172,7 +12173,7 @@ focus_tree = {
 
 		x = 0
 		y = 1
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 2.5
@@ -12207,7 +12208,7 @@ focus_tree = {
 
 		x = 0
 		y = 1
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 2.5
@@ -12253,7 +12254,7 @@ focus_tree = {
 
 		x = 2
 		y = 0
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 2.5
@@ -12299,7 +12300,7 @@ focus_tree = {
 
 		x = 0
 		y = 1
-		cost = 10
+		cost = 5
 		
 		available = {
 			is_subject = no
@@ -12327,7 +12328,7 @@ focus_tree = {
 
 		x = 2
 		y = 1
-		cost = 5
+		cost = 2.5
 
 		ai_will_do = {
 			factor = 2.5
@@ -12349,7 +12350,7 @@ focus_tree = {
 
 		x = 0
 		y = 1
-		cost = 5
+		cost = 2.5
 
 		ai_will_do = {
 			factor = 2.5
@@ -12371,7 +12372,7 @@ focus_tree = {
 
 		x = 1
 		y = 1
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 2.5
@@ -12397,7 +12398,7 @@ focus_tree = {
 
 		x = 1
 		y = 1
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 2.5
@@ -12425,7 +12426,7 @@ focus_tree = {
 
 		x = 4
 		y = 1
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 2.5
@@ -12574,7 +12575,7 @@ focus_tree = {
 
 		x = 0
 		y = 2
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 2.5
@@ -12689,7 +12690,7 @@ focus_tree = {
 
 		x = 3
 		y = 1
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 2.5
@@ -12742,7 +12743,7 @@ focus_tree = {
 
 		x = 0
 		y = 2
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 2.5
@@ -12811,7 +12812,7 @@ focus_tree = {
 
 		x = 0
 		y = 1
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 2.5
@@ -13056,7 +13057,7 @@ focus_tree = {
 
 		x = 1
 		y = 2
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 2.5
@@ -13104,7 +13105,7 @@ focus_tree = {
 
 		x = 2
 		y = 1
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 2.5
@@ -13250,7 +13251,7 @@ focus_tree = {
 
 		x = 1
 		y = 1
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 2.5
@@ -13703,7 +13704,7 @@ focus_tree = {
 				}
 			}
 		}
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 10
@@ -13809,7 +13810,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = POL_the_between_the_seas_concept
-		cost = 5
+		cost = 2.5
 
 		ai_will_do = {
 			factor = 10
@@ -13899,7 +13900,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = POL_the_baltic_alliance
-		cost = 5
+		cost = 2.5
 
 		ai_will_do = {
 			factor = 10
@@ -13946,7 +13947,7 @@ focus_tree = {
 		x = -2
 		y = 1
 		relative_position_id = POL_the_between_the_seas_concept
-		cost = 5
+		cost = 2.5
 
 		ai_will_do = {
 			factor = 10
@@ -13983,7 +13984,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = POL_the_north_sea
-		cost = 5
+		cost = 2.5
 
 		ai_will_do = {
 			factor = 10
@@ -14024,7 +14025,7 @@ focus_tree = {
 		x = -2
 		y = 1
 		relative_position_id = POL_finno_polish_pact
-		cost = 5
+		cost = 2.5
 
 		ai_will_do = {
 			factor = 10
@@ -14053,7 +14054,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = POL_finno_polish_pact
-		cost = 5
+		cost = 2.5
 
 		ai_will_do = {
 			factor = 10
@@ -14082,7 +14083,7 @@ focus_tree = {
 		x = 2
 		y = 1
 		relative_position_id = POL_finno_polish_pact
-		cost = 5
+		cost = 2.5
 
 		ai_will_do = {
 			factor = 10
@@ -14128,7 +14129,7 @@ focus_tree = {
 		x = 2
 		y = 1
 		relative_position_id = POL_the_between_the_seas_concept
-		cost = 5
+		cost = 2.5
 
 		ai_will_do = {
 			factor = 10
@@ -14165,7 +14166,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = POL_the_mediterranean
-		cost = 5
+		cost = 2.5
 
 		ai_will_do = {
 			factor = 10
@@ -14220,7 +14221,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = POL_coerce_czechoslovakia
-		cost = 5
+		cost = 2.5
 
 		ai_will_do = {
 			factor = 10
@@ -14283,7 +14284,7 @@ focus_tree = {
 		x = 2
 		y = 1
 		relative_position_id = POL_the_mediterranean
-		cost = 5
+		cost = 2.5
 
 		ai_will_do = {
 			factor = 10
@@ -14334,7 +14335,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = POL_protect_yugoslavia
-		cost = 5
+		cost = 2.5
 
 		ai_will_do = {
 			factor = 10
@@ -14424,7 +14425,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = POL_invite_greece
-		cost = 5
+		cost = 2.5
 
 		ai_will_do = {
 			factor = 10
@@ -14522,7 +14523,7 @@ focus_tree = {
 				}
 			}
 		}
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 10
@@ -14612,7 +14613,7 @@ focus_tree = {
 		x = -3
 		y = 1
 		relative_position_id = POL_prepare_for_the_inevitable
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 10
@@ -14678,7 +14679,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = POL_foreign_air_support
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 10
@@ -14713,7 +14714,7 @@ focus_tree = {
 		x = 2
 		y = 1
 		relative_position_id = POL_foreign_air_support
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 10
@@ -14767,7 +14768,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = POL_prepare_for_the_inevitable
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 10
@@ -14800,7 +14801,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = POL_prepare_for_the_inevitable
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 10
@@ -14833,7 +14834,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = POL_resistance_industries
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 10
@@ -14862,7 +14863,7 @@ focus_tree = {
 		x = 3
 		y = 1
 		relative_position_id = POL_prepare_for_the_inevitable
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 10
@@ -14936,7 +14937,7 @@ focus_tree = {
 		x = -1
 		y = 2
 		relative_position_id = POL_expand_polish_intelligence
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 10
@@ -15017,7 +15018,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = POL_expand_polish_intelligence
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 10
@@ -15076,7 +15077,7 @@ focus_tree = {
 		x = 4
 		y = 1
 		relative_position_id = POL_expand_polish_intelligence
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 1
@@ -15132,7 +15133,7 @@ focus_tree = {
 		x = 2
 		y = 1
 		relative_position_id = POL_expand_polish_intelligence
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 1
@@ -15244,7 +15245,7 @@ focus_tree = {
 		mutually_exclusive = { focus = POL_clamp_down_on_danzig }
 		x = 14
 		y = 0
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 2
@@ -15301,7 +15302,7 @@ focus_tree = {
 		x = 2
 		y = 0
 		relative_position_id = POL_develop_polish_ship_building
-		cost = 5
+		cost = 2.5
 
 		ai_will_do = {
 			factor = 2
@@ -15386,7 +15387,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = POL_develop_polish_ship_building
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 10
@@ -15444,7 +15445,7 @@ focus_tree = {
 		prerequisite = { focus = POL_develop_polish_ship_building focus = POL_clamp_down_on_danzig }
 		x = 1
 		y = 1
-		cost = 10
+		cost = 5
 		relative_position_id = POL_develop_polish_ship_building
 		ai_will_do = {
 			factor = 10
@@ -15470,7 +15471,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = POL_clamp_down_on_danzig
-		cost = 5
+		cost = 2.5
 
 		ai_will_do = {
 			factor = 10
@@ -15545,7 +15546,7 @@ focus_tree = {
 		prerequisite = { focus = POL_ban_the_nazi_party }
 		x = 1
 		y = 1
-		cost = 10
+		cost = 5
 		
 		relative_position_id = POL_ban_the_nazi_party
 
@@ -15591,7 +15592,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = POL_attract_poles_to_gdynia
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 10
@@ -15663,7 +15664,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = POL_ban_the_nazi_party
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 10
@@ -15708,7 +15709,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = POL_expand_gdynia_seaport
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 10
@@ -15765,7 +15766,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = POL_expand_gdynia_seaport
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 10
@@ -15792,7 +15793,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = POL_the_twin_threats
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 10
@@ -15818,7 +15819,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = POL_integrate_gdansk_industries
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 10
@@ -15844,7 +15845,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = POL_import_submarine_technology
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 10
@@ -15872,7 +15873,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = POL_the_twin_threats
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 10
@@ -15906,7 +15907,7 @@ focus_tree = {
 		x = 3
 		y = 1
 		relative_position_id = POL_the_twin_threats
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 10
@@ -15952,7 +15953,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = POL_strike_force
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 10
