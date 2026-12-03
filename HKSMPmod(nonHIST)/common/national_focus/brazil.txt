@@ -45,7 +45,7 @@ focus_tree = {
 		y = 0
 		#relative_position_id =
 		mutually_exclusive = { focus = BRA_end_the_state_of_emergency focus = BRA_prepare_for_second_intentona }
-		cost = 5
+		cost = 2.5
 		ai_will_do = {
 			factor = 10
 		}
@@ -102,7 +102,7 @@ focus_tree = {
 		x = -2
 		y = 1
 		relative_position_id = BRA_tribunal_de_seguranca_nacional
-		cost = 5
+		cost = 2.5
 		ai_will_do = {
 			factor = 15
 		}
@@ -135,7 +135,7 @@ focus_tree = {
 		x = 2
 		y = 1
 		relative_position_id = BRA_tribunal_de_seguranca_nacional
-		cost = 5
+		cost = 2.5
 		ai_will_do = {
 			factor = 5
 		}
@@ -169,7 +169,7 @@ focus_tree = {
 		x = 0
 		y = 2
 		relative_position_id = BRA_work_with_the_integralists
-		cost = 5
+		cost = 2.5
 		ai_will_do = {
 			factor = 10
 		}
@@ -237,7 +237,7 @@ focus_tree = {
 		x = 0
 		y = 2
 		relative_position_id = BRA_ensure_continued_military_support
-		cost = 5
+		cost = 2.5
 		ai_will_do = {
 			factor = 10
 		}
@@ -302,7 +302,7 @@ focus_tree = {
 		x = 0
 		y = 2
 		relative_position_id = BRA_tribunal_de_seguranca_nacional
-		cost = 10
+		cost = 5
 		available = {
 			OR = {
 				fascism > 0.50
@@ -327,7 +327,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = BRA_estado_novo
-		cost = 10
+		cost = 5
 		available = {
 		}
 
@@ -347,7 +347,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = BRA_estado_moderno
-		cost = 10
+		cost = 5
 		ai_will_do = {
 			factor = 20
 		}
@@ -401,7 +401,7 @@ focus_tree = {
 		y = 2
 		relative_position_id = BRA_the_polaca
 		mutually_exclusive = { focus = BRA_corporatism }
-		cost = 5
+		cost = 2.5
 		available = {
 			num_of_factories > 25
 		}
@@ -452,7 +452,7 @@ focus_tree = {
 		x = 0
 		y = 2
 		relative_position_id = BRA_anaue
-		cost = 5
+		cost = 2.5
 		ai_will_do = {
 			factor = 10
 		}
@@ -504,7 +504,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = BRA_autarky
-		cost = 5
+		cost = 2.5
 		available = {
 		}
 
@@ -522,7 +522,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = BRA_corporatism
-		cost = 5
+		cost = 2.5
 		ai_will_do = {
 			factor = 10
 		}
@@ -557,7 +557,7 @@ focus_tree = {
 		x = 0
 		y = 6
 		relative_position_id = BRA_cohen_plan
-		cost = 10
+		cost = 5
 		ai_will_do = {
 			factor = 20
 		}
@@ -578,7 +578,7 @@ focus_tree = {
 		x = -4
 		y = 1
 		relative_position_id = BRA_the_polaca
-		cost = 5
+		cost = 2.5
 		ai_will_do = {
 			factor = 30
 		}
@@ -660,7 +660,7 @@ focus_tree = {
 		x = -2
 		y = 1
 		relative_position_id = BRA_the_polaca
-		cost = 5
+		cost = 2.5
 		ai_will_do = {
 			factor = 20
 		}
@@ -682,7 +682,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = BRA_ban_political_parties
-		cost = 5
+		cost = 2.5
 		ai_will_do = {
 			factor = 15
 		}
@@ -705,7 +705,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = BRA_establish_psad
-		cost = 10
+		cost = 5
 		ai_will_do = {
 			factor = 10
 		}
@@ -758,7 +758,7 @@ focus_tree = {
 		x = 1
 		y = 2
 		relative_position_id = BRA_decree_no_37
-		cost = 10
+		cost = 5
 		available = {
 		}
 
@@ -779,7 +779,7 @@ focus_tree = {
 		x = 2
 		y = 1
 		relative_position_id = BRA_reward_army_loyalty
-		cost = 5
+		cost = 2.5
 		available = {
 			has_stability > 0.7
 		}
@@ -812,7 +812,7 @@ focus_tree = {
 		x = 0
 		y = 3
 		relative_position_id = BRA_reward_army_loyalty
-		cost = 10
+		cost = 5
 		ai_will_do = {
 			factor = 20
 		}
@@ -840,7 +840,7 @@ focus_tree = {
 		x = 2
 		y = 1
 		relative_position_id = BRA_anaue
-		cost = 10
+		cost = 5
 		ai_will_do = {
 			factor = 9
 		}
@@ -873,7 +873,7 @@ focus_tree = {
 		x = 4
 		y = 1
 		relative_position_id = BRA_anaue
-		cost = 10
+		cost = 5
 		ai_will_do = {
 			factor = 11
 		}
@@ -897,7 +897,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = BRA_reject_cosmopolitanism
-		cost = 10
+		cost = 5
 		ai_will_do = {
 			factor = 2
 		}
@@ -925,7 +925,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = BRA_departamento_feminino
-		cost = 10
+		cost = 5
 		ai_will_do = {
 			factor = 10
 		}
@@ -962,7 +962,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = BRA_in_vargas_we_trust
-		cost = 5
+		cost = 2.5
 		ai_will_do = {
 			factor = 20
 		}
@@ -986,7 +986,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = BRA_brazil_integral
-		cost = 5
+		cost = 2.5
 		ai_will_do = {
 			factor = 10
 		}
@@ -1036,7 +1036,7 @@ focus_tree = {
 		x = 0
 		y = 4
 		relative_position_id = BRA_brazil_integral
-		cost = 10
+		cost = 5
 		ai_will_do = {
 			factor = 15
 		}
@@ -1064,7 +1064,7 @@ focus_tree = {
 		x = 12
 		y = 0
 		relative_position_id = BRA_tribunal_de_seguranca_nacional
-		cost = 5
+		cost = 2.5
 		ai_will_do = {
 			factor = 15
 		}
@@ -1123,7 +1123,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = BRA_coffee_crisis_aftermath
-		cost = 10
+		cost = 5
 		ai_will_do = {
 			factor = 10
 		}
@@ -1148,7 +1148,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = BRA_coffee_crisis_aftermath
-		cost = 10
+		cost = 5
 		ai_will_do = {
 			factor = 10
 		}
@@ -1183,7 +1183,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = BRA_radio_nacional
-		cost = 10
+		cost = 5
 		available = {
 		}
 
@@ -1221,7 +1221,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = BRA_desenvolvimentismo
-		cost = 10
+		cost = 5
 		ai_will_do = {
 			factor = 20
 		}
@@ -1254,7 +1254,7 @@ focus_tree = {
 		x = 4
 		y = 1
 		relative_position_id = BRA_desenvolvimentismo
-		cost = 10
+		cost = 5
 		ai_will_do = {
 			factor = 18
 		}
@@ -1306,7 +1306,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = BRA_stimulate_the_civilian_economy
-		cost = 10
+		cost = 5
 		ai_will_do = {
 			factor = 16
 		}
@@ -1352,7 +1352,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = BRA_domestic_arms_industry
-		cost = 5
+		cost = 2.5
 		ai_will_do = {
 			factor = 15
 		}
@@ -1404,7 +1404,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = BRA_promote_resource_extraction
-		cost = 5
+		cost = 2.5
 		available = {
 		}
 
@@ -1426,7 +1426,7 @@ focus_tree = {
 		x = -2
 		y = 1
 		relative_position_id = BRA_radio_nacional
-		cost = 5
+		cost = 2.5
 		available = {
 			NOT = {
 				has_completed_focus = BRA_sway_the_cangaco
@@ -1447,7 +1447,7 @@ focus_tree = {
 		x = 2
 		y = 1
 		relative_position_id = BRA_desenvolvimentismo
-		cost = 5
+		cost = 2.5
 		ai_will_do = {
 			factor = 5
 		}
@@ -1469,7 +1469,7 @@ focus_tree = {
 		x = -2
 		y = 1
 		relative_position_id = BRA_promote_resource_extraction
-		cost = 5
+		cost = 2.5
 		ai_will_do = {
 			factor = 10
 		}
@@ -1538,7 +1538,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = BRA_invest_in_railways
-		cost = 10
+		cost = 5
 		ai_will_do = {
 			factor = 19
 		}
@@ -1583,7 +1583,7 @@ focus_tree = {
 		x = 2
 		y = 1
 		relative_position_id = BRA_companhia_siderurgica_nacional
-		cost = 10
+		cost = 5
 		available = {
 		}
 
@@ -1622,7 +1622,7 @@ focus_tree = {
 		x = -2
 		y = 1
 		relative_position_id = BRA_batalha_do_borracha
-		cost = 10
+		cost = 5
 		available = {
 			496 = {
 				is_controlled_by = ROOT
@@ -1656,7 +1656,7 @@ focus_tree = {
 		x = 2
 		y = 1
 		relative_position_id = BRA_invest_in_railways
-		cost = 5
+		cost = 2.5
 		ai_will_do = {
 			factor = 8
 		}
@@ -1699,7 +1699,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = BRA_national_petroleum_council
-		cost = 5
+		cost = 2.5
 		ai_will_do = {
 			factor = 9
 		}
@@ -1744,7 +1744,7 @@ focus_tree = {
 		y = 2
 		relative_position_id = BRA_invest_in_road_infrastructure
 		mutually_exclusive = { focus = BRA_expand_fordlandia }
-		cost = 10
+		cost = 5
 		ai_will_do = {
 			factor = 4
 		}
@@ -1789,7 +1789,7 @@ focus_tree = {
 		y = 2
 		relative_position_id = BRA_invest_in_road_infrastructure
 		mutually_exclusive = { focus = BRA_fabrica_nacional_de_motores }
-		cost = 10
+		cost = 5
 		ai_will_do = {
 			factor = 4
 		}
@@ -1855,7 +1855,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = BRA_invest_in_road_infrastructure
-		cost = 10
+		cost = 5
 		ai_will_do = {
 			factor = 4
 		}
@@ -1876,7 +1876,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = BRA_batalha_do_borracha
-		cost = 5
+		cost = 2.5
 		ai_will_do = {
 			factor = 7
 		}
@@ -1914,7 +1914,7 @@ focus_tree = {
 		y = 1
 		relative_position_id = BRA_banco_do_brasil
 		#mutually_exclusive = { focus = BRA_centralize_development }
-		cost = 5
+		cost = 2.5
 		available = {
 		}
 		ai_will_do = {
@@ -1973,7 +1973,7 @@ focus_tree = {
 		y = 1
 		relative_position_id = BRA_banco_do_brasil
 		#mutually_exclusive = { focus = BRA_federal_development }
-		cost = 5
+		cost = 2.5
 		ai_will_do = {
 			factor = 4
 		}
@@ -2027,7 +2027,7 @@ focus_tree = {
 		x = 0
 		y = 2
 		relative_position_id = BRA_banco_do_brasil
-		cost = 5
+		cost = 2.5
 		available = {
 		}
 
@@ -2054,7 +2054,7 @@ focus_tree = {
 		x = -10
 		y = 1
 		relative_position_id = BRA_secure_our_borders
-		cost = 5
+		cost = 2.5
 		ai_will_do = {
 			factor = 30
 			modifier = {
@@ -2101,7 +2101,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = BRA_cooperation_in_the_americas
-		cost = 10
+		cost = 5
 		ai_will_do = {
 			factor = 20
 		}
@@ -2254,7 +2254,7 @@ focus_tree = {
 		x = 2
 		y = 1
 		relative_position_id = BRA_cooperation_in_the_americas
-		cost = 5
+		cost = 2.5
 		ai_will_do = {
 			factor = 5
 			modifier = {
@@ -2292,7 +2292,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = BRA_reach_out_to_our_neighbors
-		cost = 5
+		cost = 2.5
 		bypass = {
 		}
 		available = {
@@ -2378,7 +2378,7 @@ focus_tree = {
 		x = 2
 		y = 1
 		relative_position_id = BRA_reach_out_to_our_neighbors
-		cost = 5
+		cost = 2.5
 		bypass = {
 		}
 		available = {
@@ -2437,7 +2437,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = BRA_south_american_defense_cooperation
-		cost = 5
+		cost = 2.5
 		bypass = {
 		}
 		available = {
@@ -2480,7 +2480,7 @@ focus_tree = {
 		x = -2
 		y = 1
 		relative_position_id = BRA_cooperation_in_the_americas
-		cost = 5
+		cost = 2.5
 		ai_will_do = {
 			factor = 20
 		}
@@ -2532,7 +2532,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		
-		cost = 10
+		cost = 5
 		available = {
 			any_country = {
 				original_tag = GER
@@ -2576,7 +2576,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = BRA_washington_accords
-		cost = 10
+		cost = 5
 		bypass = {
 			is_in_faction_with = USA
 		}
@@ -2636,7 +2636,7 @@ focus_tree = {
 
 		relative_position_id = BRA_washington_accords
 
-		cost = 5
+		cost = 2.5
 		ai_will_do = {
 			factor = 15
 		}
@@ -2779,7 +2779,7 @@ focus_tree = {
 		x = -4
 		y = 1
 		relative_position_id = BRA_washington_accords
-		cost = 5
+		cost = 2.5
 		ai_will_do = {
 			factor = 10
 		}
@@ -2824,7 +2824,7 @@ focus_tree = {
 		x = -4
 		y = 1
 		relative_position_id = BRA_cooperation_in_the_americas
-		cost = 10
+		cost = 5
 		ai_will_do = {
 			factor = 0
 		}
@@ -2892,7 +2892,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = BRA_natal_naval_base
-		cost = 5
+		cost = 2.5
 		available = {
 			is_in_faction_with = USA
 		}
@@ -2950,7 +2950,7 @@ focus_tree = {
 		x = 4
 		y = 1
 		relative_position_id = BRA_cooperation_in_the_americas
-		cost = 10
+		cost = 5
 		ai_will_do = {
 			factor = 0
 		}
@@ -3001,7 +3001,7 @@ focus_tree = {
 		y = 1
 		relative_position_id = BRA_potenji_river_conference
 		mutually_exclusive = { focus = BRA_south_american_research_cooperation }
-		cost = 5
+		cost = 2.5
 		ai_will_do = {
 			factor = 10
 		}
@@ -3043,7 +3043,7 @@ focus_tree = {
 		x = 5
 		y = 1
 		relative_position_id = BRA_secure_our_borders
-		cost = 10
+		cost = 5
 		ai_will_do = {
 			factor = 9
 			modifier = {
@@ -3101,7 +3101,7 @@ focus_tree = {
 		x = -4
 		y = 1
 		relative_position_id = BRA_domination_of_the_americas
-		cost = 5
+		cost = 2.5
 		ai_will_do = {
 			factor = 20
 			modifier = {
@@ -3165,7 +3165,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = BRA_berlin_accords
-		cost = 10
+		cost = 5
 		ai_will_do = {
 			factor = 15
 		}
@@ -3203,7 +3203,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = BRA_expand_operation_bolivar
-		cost = 5
+		cost = 2.5
 		ai_will_do = {
 			factor = 5
 		}
@@ -3326,7 +3326,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = BRA_expand_operation_bolivar
-		cost = 5
+		cost = 2.5
 		ai_will_do = {
 			factor = 15
 		}
@@ -3407,7 +3407,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = BRA_german_subs
-		cost = 10
+		cost = 5
 		ai_will_do = {
 			factor = 10
 		}
@@ -3734,7 +3734,7 @@ focus_tree = {
 		x = 4
 		y = 1
 		relative_position_id = BRA_domination_of_the_americas
-		cost = 5
+		cost = 2.5
 		ai_will_do = {
 			factor = 10
 			modifier = {
@@ -3790,7 +3790,7 @@ focus_tree = {
 		x =-2
 		y = 1
 		relative_position_id = BRA_domination_of_the_americas
-		cost = 10
+		cost = 5
 		ai_will_do = {
 			factor = 30
 		}
@@ -3842,7 +3842,7 @@ focus_tree = {
 		x = -2
 		y = 1
 		relative_position_id = BRA_anaue
-		cost = 5
+		cost = 2.5
 		ai_will_do = {
 			factor = 0
 		}
@@ -3877,7 +3877,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = BRA_domination_of_the_americas
-		cost = 5
+		cost = 2.5
 		ai_will_do = {
 			factor = 10
 			modifier = {
@@ -3954,7 +3954,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = BRA_rome_accords
-		cost = 10
+		cost = 5
 		ai_will_do = {
 			factor = 10
 		}
@@ -3996,7 +3996,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = BRA_italian_car_industry
-		cost = 5
+		cost = 2.5
 		ai_will_do = {
 			factor = 10
 		}
@@ -4099,7 +4099,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = BRA_italian_car_industry
-		cost = 5
+		cost = 2.5
 		ai_will_do = {
 			factor = 10
 		}
@@ -4199,7 +4199,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = BRA_italian_trucks
-		cost = 10
+		cost = 5
 		ai_will_do = {
 			factor = 10
 		}
@@ -4288,7 +4288,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = BRA_guyana_crisis
-		cost = 5
+		cost = 2.5
 		ai_will_do = {
 			factor = 15
 			modifier = {
@@ -4330,7 +4330,7 @@ focus_tree = {
 		y = 1
 		relative_position_id = BRA_guyana_crisis
 		will_lead_to_war_with = PAR
-		cost = 5
+		cost = 2.5
 		ai_will_do = {
 			factor = 10
 			modifier = {
@@ -4372,7 +4372,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = BRA_paraguay_intervention
-		cost = 5
+		cost = 2.5
 		ai_will_do = {
 			factor = 15
 			modifier = {
@@ -4414,7 +4414,7 @@ focus_tree = {
 		x = 0
 		y = 1
 		relative_position_id = BRA_attack_bolivia
-		cost = 5
+		cost = 2.5
 		ai_will_do = {
 			factor = 15
 			modifier = {
@@ -4451,7 +4451,7 @@ focus_tree = {
 		will_lead_to_war_with = PRU
 		will_lead_to_war_with = PAN
 		will_lead_to_war_with = COL
-		cost = 10
+		cost = 5
 		ai_will_do = {
 			factor = 10
 			modifier = {
@@ -4557,7 +4557,7 @@ focus_tree = {
 		x = 2
 		y = 1
 		relative_position_id = BRA_domination_of_the_americas
-		cost = 5
+		cost = 2.5
 		ai_will_do = {
 			factor = 5
 			modifier = {
@@ -4594,7 +4594,7 @@ focus_tree = {
 		y = 0
 		relative_position_id = BRA_tribunal_de_seguranca_nacional
 		mutually_exclusive = { focus = BRA_tribunal_de_seguranca_nacional focus = BRA_prepare_for_second_intentona }
-		cost = 5
+		cost = 2.5
 		ai_will_do = {
 			factor = 5
 		}
@@ -4638,7 +4638,7 @@ focus_tree = {
 		relative_position_id = BRA_end_the_state_of_emergency
 		prerequisite = { focus = BRA_end_the_state_of_emergency }
 		mutually_exclusive = { focus = BRA_romanticize_the_old_empire }
-		cost = 5
+		cost = 2.5
 		ai_will_do = {
 			factor = 20
 		}
@@ -4683,7 +4683,7 @@ focus_tree = {
 		relative_position_id = BRA_repeal_the_national_security_law
 		prerequisite = { focus = BRA_repeal_the_national_security_law }
 		mutually_exclusive = { focus = BRA_continue_centralization } 
-		cost = 5
+		cost = 2.5
 		ai_will_do = {
 			factor = 10
 		}
@@ -4727,7 +4727,7 @@ focus_tree = {
 		relative_position_id = BRA_repeal_the_national_security_law
 		prerequisite = { focus = BRA_repeal_the_national_security_law }
 		mutually_exclusive = { focus = BRA_greater_federalism }
-		cost = 5
+		cost = 2.5
 		ai_will_do = {
 			factor = 10
 		}
@@ -4748,7 +4748,7 @@ focus_tree = {
 		y = 2
 		relative_position_id = BRA_continue_centralization
 		prerequisite = { focus = BRA_continue_centralization }
-		cost = 10
+		cost = 5
 		ai_will_do = {
 			factor = 10
 		}
@@ -4770,7 +4770,7 @@ focus_tree = {
 		y = 2
 		relative_position_id = BRA_greater_federalism
 		prerequisite = { focus = BRA_greater_federalism }
-		cost = 10
+		cost = 5
 		ai_will_do = {
 			factor = 10
 		}
@@ -4852,7 +4852,7 @@ focus_tree = {
 		relative_position_id = BRA_implement_a_national_guard
 		prerequisite = { focus = BRA_implement_a_national_guard }
 		#mutually_exclusive = { focus = BRA_establish_the_brazilian_investment_bank }
-		cost = 5
+		cost = 2.5
 		ai_will_do = {
 			factor = 15
 		}
@@ -4877,7 +4877,7 @@ focus_tree = {
 		#	focus = BRA_constitutional_monarchy
 		}
 		#mutually_exclusive = { focus = BRA_nationalize_the_banks }
-		cost = 5
+		cost = 2.5
 		ai_will_do = {
 			factor = 10
 		}
@@ -4898,7 +4898,7 @@ focus_tree = {
 		y = 1
 		relative_position_id = BRA_establish_the_brazilian_investment_bank
 		prerequisite = { focus = BRA_establish_the_brazilian_investment_bank }
-		cost = 10
+		cost = 5
 		ai_will_do = {
 			factor = 10
 		}
@@ -4919,7 +4919,7 @@ focus_tree = {
 		y = 1
 		relative_position_id = BRA_nationalize_the_banks
 		prerequisite = { focus = BRA_nationalize_the_banks }
-		cost = 10
+		cost = 5
 		ai_will_do = {
 			factor = 15
 		}
@@ -4940,7 +4940,7 @@ focus_tree = {
 		y = 1
 		relative_position_id = BRA_implement_article_138
 		prerequisite = { focus = BRA_implement_article_138 focus = BRA_church }
-		cost = 10
+		cost = 5
 		ai_will_do = {
 			factor = 20
 		}
@@ -4964,7 +4964,7 @@ focus_tree = {
 			focus = BRA_court_the_military 
 			#focus = BRA_constitutional_monarchy 
 		}
-		cost = 5
+		cost = 2.5
 		ai_will_do = {
 			factor = 20
 		}
@@ -5007,7 +5007,7 @@ focus_tree = {
 		y = 2
 		relative_position_id = BRA_ban_the_communist_party
 		prerequisite = { focus = BRA_ban_the_communist_party }
-		cost = 10
+		cost = 5
 		ai_will_do = {
 			factor = 10
 		}
@@ -5031,7 +5031,7 @@ focus_tree = {
 		y = 1
 		relative_position_id = BRA_posts_for_generals
 		prerequisite = { focus = BRA_posts_for_generals }
-		cost = 5
+		cost = 2.5
 		ai_will_do = {
 			factor = 10
 		}
@@ -5056,7 +5056,7 @@ focus_tree = {
 		y = 1
 		relative_position_id = BRA_implement_a_national_guard
 		prerequisite = { focus = BRA_implement_a_national_guard }
-		cost = 10
+		cost = 5
 		available = {
 			#neutrality < 0.21
 		}
@@ -5099,7 +5099,7 @@ focus_tree = {
 		y = 2
 		relative_position_id = BRA_end_military_interference
 		prerequisite = { focus = BRA_end_military_interference }
-		cost = 10
+		cost = 5
 		available = {
 		}
 
@@ -5123,7 +5123,7 @@ focus_tree = {
 		y = 1
 		relative_position_id = BRA_free_speech
 		prerequisite = { focus = BRA_free_speech }
-		cost = 5
+		cost = 2.5
 		ai_will_do = {
 			factor = 10
 		}
@@ -5148,7 +5148,7 @@ focus_tree = {
 		y = 1
 		relative_position_id = BRA_us_brazil_technology_exchange
 		prerequisite = { focus = BRA_us_brazil_technology_exchange focus = BRA_south_american_research_cooperation }
-		cost = 5
+		cost = 2.5
 		ai_will_do = {
 			factor = 0
 		}
@@ -5183,7 +5183,7 @@ focus_tree = {
 		y = 1
 		relative_position_id = BRA_tech_slot_2
 		prerequisite = { focus = BRA_free_speech focus = BRA_posts_for_generals }
-		cost = 5
+		cost = 2.5
 		ai_will_do = {
 			factor = 10
 		}
@@ -5219,7 +5219,7 @@ focus_tree = {
 		y = 2
 		relative_position_id = BRA_address_labor_disputes
 		prerequisite = { focus = BRA_address_labor_disputes }
-		cost = 5
+		cost = 2.5
 		ai_will_do = {
 			factor = 5
 		}
@@ -5243,7 +5243,7 @@ focus_tree = {
 		y = 2
 		relative_position_id = BRA_address_labor_disputes
 		prerequisite = { focus = BRA_address_labor_disputes }
-		cost = 5
+		cost = 2.5
 		ai_will_do = {
 			factor = 5
 		}
@@ -5278,7 +5278,7 @@ focus_tree = {
 		y = 1
 		relative_position_id = BRA_address_labor_disputes
 		prerequisite = { focus = BRA_address_labor_disputes }
-		cost = 5
+		cost = 2.5
 		ai_will_do = {
 			factor = 5
 		}
@@ -5335,7 +5335,7 @@ focus_tree = {
 		relative_position_id = BRA_tech_slot_2
 		prerequisite = { focus = BRA_address_labor_disputes }
 		#mutually_exclusive = { focus = BRA_secure_our_borders }
-		cost = 10
+		cost = 5
 		ai_will_do = {
 			factor = 30
 		}
@@ -5370,7 +5370,7 @@ focus_tree = {
 		y = 0
 		relative_position_id = BRA_end_the_state_of_emergency
 		mutually_exclusive = { focus = BRA_tribunal_de_seguranca_nacional focus = BRA_end_the_state_of_emergency }
-		cost = 5
+		cost = 2.5
 		available = {
 		}
 		ai_will_do = {
@@ -5437,7 +5437,7 @@ focus_tree = {
 		y = 1
 		relative_position_id = BRA_prepare_for_second_intentona
 		prerequisite = { focus = BRA_prepare_for_second_intentona }
-		cost = 10
+		cost = 3
 		ai_will_do = {
 			factor = 20
 		}
@@ -5461,7 +5461,7 @@ focus_tree = {
 		y = 1
 		relative_position_id = BRA_prepare_for_second_intentona
 		prerequisite = { focus = BRA_prepare_for_second_intentona }
-		cost = 5
+		cost = 3
 		ai_will_do = {
 			factor = 30
 		}
@@ -5486,7 +5486,7 @@ focus_tree = {
 		relative_position_id = BRA_infilitrate_the_military
 		prerequisite = { focus = BRA_infilitrate_the_military focus = BRA_radicalize_the_proletariat }
 		mutually_exclusive = { focus = BRA_revive_the_anl }
-		cost = 5
+		cost = 2.5
 		ai_will_do = {
 			factor = 5
 		}
@@ -5523,7 +5523,7 @@ focus_tree = {
 		relative_position_id = BRA_radicalize_the_proletariat
 		prerequisite = { focus = BRA_radicalize_the_proletariat focus = BRA_infilitrate_the_military }
 		mutually_exclusive = { focus = BRA_free_prestes }
-		cost = 5
+		cost = 2.5
 		ai_will_do = {
 			factor = 5
 		}
@@ -5552,7 +5552,7 @@ focus_tree = {
 		relative_position_id = BRA_revive_the_anl
 		prerequisite = { focus = BRA_revive_the_anl }
 		#mutually_exclusive = { focus = BRA_seek_international_support }
-		cost = 5
+		cost = 2.5
 		ai_will_do = {
 			factor = 10
 		}
@@ -5576,7 +5576,7 @@ focus_tree = {
 		relative_position_id = BRA_free_prestes
 		prerequisite = { focus = BRA_free_prestes }
 		#mutually_exclusive = { focus = BRA_seek_international_support }
-		cost = 5
+		cost = 2.5
 		ai_will_do = {
 			factor = 10
 		}
@@ -5610,7 +5610,7 @@ focus_tree = {
 		y = 4
 		relative_position_id = BRA_prepare_for_second_intentona
 		prerequisite = { focus = BRA_free_prestes focus = BRA_revive_the_anl }
-		cost = 10
+		cost = 2.5
 		available = {
 			communism > 0.35
 		}
@@ -5809,7 +5809,7 @@ focus_tree = {
 		prerequisite = { focus = BRA_launch_the_revolution }
 		prerequisite = { focus = BRA_free_prestes }
 		mutually_exclusive = { focus = BRA_oust_prestes focus = BRA_cangaco_coup }
-		cost = 10
+		cost = 5
 		ai_will_do = {
 			factor = 10
 		}
@@ -5855,7 +5855,7 @@ focus_tree = {
 		prerequisite = { focus = BRA_launch_the_revolution }
 		prerequisite = { focus = BRA_revive_the_anl }
 		mutually_exclusive = { focus = BRA_align_with_moscow focus = BRA_cangaco_coup }
-		cost = 10
+		cost = 5
 		ai_will_do = {
 			factor = 5
 		}
@@ -5891,7 +5891,7 @@ focus_tree = {
 		prerequisite = { focus = BRA_launch_the_revolution }
 		prerequisite = { focus = BRA_sway_the_cangaco }
 		mutually_exclusive = { focus = BRA_align_with_moscow focus = BRA_oust_prestes }
-		cost = 10
+		cost = 5
 		ai_will_do = {
 			factor = 1
 		}
@@ -5940,7 +5940,7 @@ focus_tree = {
 		y = 1
 		relative_position_id = BRA_align_with_moscow
 		prerequisite = { focus = BRA_align_with_moscow focus = BRA_oust_prestes focus = BRA_cangaco_coup }
-		cost = 10
+		cost = 5
 		ai_will_do = {
 			factor = 10
 		}
@@ -5961,7 +5961,7 @@ focus_tree = {
 		y = 1
 		relative_position_id = BRA_nationalization_of_industry
 		prerequisite = { focus = BRA_nationalization_of_industry }
-		cost = 5
+		cost = 2.5
 		ai_will_do = {
 			factor = 5
 		}
@@ -5982,7 +5982,7 @@ focus_tree = {
 		y = 1
 		relative_position_id = BRA_collectivization_of_agriculture
 		prerequisite = { focus = BRA_collectivization_of_agriculture }
-		cost = 5
+		cost = 2.5
 		ai_will_do = {
 			factor = 3
 		}
@@ -6014,7 +6014,7 @@ focus_tree = {
 		y = 1
 		relative_position_id = BRA_nationalization_of_industry
 		prerequisite = { focus = BRA_nationalization_of_industry }
-		cost = 10
+		cost = 5
 		ai_will_do = {
 			factor = 10
 		}
@@ -6086,7 +6086,7 @@ focus_tree = {
 		y = 1
 		relative_position_id = BRA_rapid_industrialization
 		prerequisite = { focus = BRA_rapid_industrialization }
-		cost = 5
+		cost = 2.5
 		ai_will_do = {
 			factor = 2
 		}
@@ -6107,7 +6107,7 @@ focus_tree = {
 		y = 1
 		relative_position_id = BRA_rapid_industrialization
 		prerequisite = { focus = BRA_rapid_industrialization }
-		cost = 5
+		cost = 2.5
 		ai_will_do = {
 			factor = 15
 		}
@@ -6128,7 +6128,7 @@ focus_tree = {
 		y = 2
 		relative_position_id = BRA_rapid_industrialization
 		prerequisite = { focus = BRA_state_atheism focus = BRA_allow_the_church_to_operate }
-		cost = 5
+		cost = 2.5
 		ai_will_do = {
 			factor = 20
 		}
@@ -6150,7 +6150,7 @@ focus_tree = {
 		y = 1
 		relative_position_id = BRA_align_with_moscow
 		prerequisite = { focus = BRA_align_with_moscow }
-		cost = 10
+		cost = 2.5
 		ai_will_do = {
 			factor = 10
 		}
@@ -6198,7 +6198,7 @@ focus_tree = {
 		y = 1
 		relative_position_id = BRA_align_with_moscow
 		prerequisite = { focus = BRA_align_with_moscow focus = BRA_oust_prestes focus = BRA_cangaco_coup }
-		cost = 5
+		cost = 2.5
 		ai_will_do = {
 			factor = 3
 		}
@@ -6222,7 +6222,7 @@ focus_tree = {
 		y = 1
 		relative_position_id = BRA_align_with_moscow
 		prerequisite = { focus = BRA_align_with_moscow focus = BRA_oust_prestes focus = BRA_cangaco_coup }
-		cost = 10
+		cost = 5
 		ai_will_do = {
 			factor = 30
 		}
@@ -6244,7 +6244,7 @@ focus_tree = {
 		relative_position_id = BRA_soviet_economic_aid
 		prerequisite = { focus = BRA_soviet_economic_aid }
 		mutually_exclusive = { focus = BRA_license_soviet_designs }
-		cost = 5
+		cost = 2.5
 		ai_will_do = {
 			factor = 10
 		}
@@ -6307,7 +6307,7 @@ focus_tree = {
 		relative_position_id = BRA_soviet_economic_aid
 		prerequisite = { focus = BRA_soviet_economic_aid }
 		mutually_exclusive = { focus = BRA_purchase_soviet_equipment }
-		cost = 5
+		cost = 2.5
 		ai_will_do = {
 			factor = 4
 		}
@@ -6346,7 +6346,7 @@ focus_tree = {
 		y = 1
 		relative_position_id = BRA_license_soviet_designs
 		prerequisite = { focus = BRA_license_soviet_designs focus = BRA_purchase_soviet_equipment }
-		cost = 5
+		cost = 2.5
 		ai_will_do = {
 			factor = 10
 		}
@@ -6428,7 +6428,7 @@ focus_tree = {
 		y = 1
 		relative_position_id = BRA_align_with_moscow
 		prerequisite = { focus = BRA_align_with_moscow focus = BRA_oust_prestes focus = BRA_cangaco_coup }
-		cost = 5
+		cost = 2.5
 		ai_will_do = {
 			factor = 3
 		}
@@ -6518,7 +6518,7 @@ focus_tree = {
 		relative_position_id = BRA_launch_the_revolution
 		prerequisite = { focus = BRA_soviet_arms_industry focus = BRA_equality_for_women }
 		#mutually_exclusive = { focus = BRA_the_international_crisis }
-		cost = 10
+		cost = 5
 		ai_will_do = {
 			factor = 15
 		}
@@ -6546,7 +6546,7 @@ focus_tree = {
 		relative_position_id = BRA_spread_the_revolution
 		prerequisite = { focus = BRA_spread_the_revolution }
 		mutually_exclusive = { focus = BRA_create_faction }
-		cost = 10
+		cost = 5
 		ai_will_do = {
 			factor = 10
 		}
@@ -6582,7 +6582,7 @@ focus_tree = {
 		x = -1
 		y = 1
 		relative_position_id = BRA_join_the_comintern
-		cost = 10
+		cost = 5
 		ai_will_do = {
 			factor = 3
 			modifier = {
@@ -6646,7 +6646,7 @@ focus_tree = {
 		relative_position_id = BRA_spread_the_revolution
 		prerequisite = { focus = BRA_spread_the_revolution }
 		mutually_exclusive = { focus = BRA_join_the_comintern }
-		cost = 10
+		cost = 5
 		ai_will_do = {
 			factor = 10
 		}
@@ -6680,7 +6680,7 @@ focus_tree = {
 		y = 1
 		relative_position_id = BRA_join_the_comintern
 		prerequisite = { focus = BRA_join_the_comintern focus = BRA_create_faction }
-		cost = 10
+		cost = 5
 		ai_will_do = {
 			factor = 5
 		}
@@ -6702,7 +6702,7 @@ focus_tree = {
 		y = 1
 		relative_position_id = BRA_create_faction
 		prerequisite = { focus = BRA_create_faction focus = BRA_join_the_comintern }
-		cost = 5
+		cost = 2.5
 		available = {
 		}
 
@@ -6720,7 +6720,7 @@ focus_tree = {
 		y = 1
 		relative_position_id = BRA_kgbrazil
 		prerequisite = { focus = BRA_kgbrazil }
-		cost = 5
+		cost = 2.5
 		ai_will_do = {
 			factor = 4
 		}
@@ -6763,7 +6763,7 @@ focus_tree = {
 		y = 2
 		relative_position_id = BRA_create_faction
 		prerequisite = { focus = BRA_create_faction focus = BRA_join_the_comintern }
-		cost = 5
+		cost = 2.5
 		ai_will_do = {
 			factor = 15
 		}
@@ -6790,7 +6790,7 @@ focus_tree = {
 		x = 1
 		y = 1
 		relative_position_id = BRA_create_faction
-		cost = 10
+		cost = 5
 		ai_will_do = {
 			factor = 3
 			modifier = {
@@ -6860,7 +6860,7 @@ focus_tree = {
 		relative_position_id = BRA_end_the_state_of_emergency
 		prerequisite = { focus = BRA_end_the_state_of_emergency }
 		mutually_exclusive = { focus = BRA_repeal_the_national_security_law }
-		cost = 10
+		cost = 5
 		ai_will_do = {
 			factor = 5
 		}
@@ -6890,7 +6890,7 @@ focus_tree = {
 		relative_position_id = BRA_romanticize_the_old_empire
 		prerequisite = { focus = BRA_romanticize_the_old_empire }
 		mutually_exclusive = { focus = BRA_petropolis_line }
-		cost = 5
+		cost = 2.5
 		ai_will_do = {
 			factor = 20
 		}
@@ -6914,7 +6914,7 @@ focus_tree = {
 		relative_position_id = BRA_romanticize_the_old_empire
 		prerequisite = { focus = BRA_romanticize_the_old_empire }
 		mutually_exclusive = { focus = BRA_vassouras_line }
-		cost = 5
+		cost = 2.5
 		ai_will_do = {
 			factor = 5
 		}
@@ -6937,7 +6937,7 @@ focus_tree = {
 		y = 1
 		relative_position_id = BRA_petropolis_line
 		prerequisite = { focus = BRA_vassouras_line focus = BRA_petropolis_line }
-		cost = 5
+		cost = 2.5
 		ai_will_do = {
 			factor = 10
 		}
@@ -6969,7 +6969,7 @@ focus_tree = {
 		y = 1
 		relative_position_id = BRA_restore_the_coffee_barons
 		prerequisite = { focus = BRA_restore_the_coffee_barons }
-		cost = 10
+		cost = 5
 		ai_will_do = {
 			factor = 10
 		}
@@ -7015,7 +7015,7 @@ focus_tree = {
 		prerequisite = { focus = BRA_constitutional_monarchy }
 		#prerequisite = { focus = BRA_court_the_military }
 		#mutually_exclusive = { focus = BRA_bicarmel_legislature }
-		cost = 10
+		cost = 5
 		cancel_if_invalid = no
 		ai_will_do = {
 			factor = 10
@@ -7042,7 +7042,7 @@ focus_tree = {
 		relative_position_id = BRA_constitutional_monarchy
 		prerequisite = { focus = BRA_constitutional_monarchy }
 		
-		cost = 10
+		cost = 5
 
 		ai_will_do = {
 			factor = 10
@@ -7130,7 +7130,7 @@ focus_tree = {
 		prerequisite = { focus = BRA_invest_in_the_armed_forces }
 		#prerequisite = { focus = BRA_court_the_military }
 		#mutually_exclusive = { focus = BRA_undermine_democracy }
-		cost = 10
+		cost = 5
 		ai_will_do = {
 			factor = 10
 		}
@@ -7153,7 +7153,7 @@ focus_tree = {
 		relative_position_id = BRA_constitutional_monarchy
 		prerequisite = { focus = BRA_constitutional_monarchy }
 		#prerequisite = { focus = BRA_court_the_military }
-		cost = 5
+		cost = 2.5
 		ai_will_do = {
 			factor = 10
 		}
@@ -7184,7 +7184,7 @@ focus_tree = {
 		relative_position_id = BRA_issue_lordships
 		prerequisite = { focus = BRA_issue_lordships }
 		#prerequisite = { focus = BRA_court_the_military }
-		cost = 10
+		cost = 5
 		ai_will_do = {
 			factor = 10
 		}
@@ -7209,7 +7209,7 @@ focus_tree = {
 		relative_position_id = BRA_undermine_democracy
 		prerequisite = { focus = BRA_undermine_democracy }
 		#prerequisite = { focus = BRA_court_the_military }
-		cost = 5
+		cost = 2.5
 		cancel_if_invalid = no
 		ai_will_do = {
 			factor = 10
@@ -7277,7 +7277,7 @@ focus_tree = {
 		relative_position_id = BRA_use_the_national_security_law
 		prerequisite = { focus = BRA_use_the_national_security_law }
 		
-		cost = 5
+		cost = 2.5
 		ai_will_do = {
 			factor = 5
 			modifier = {
@@ -7317,7 +7317,7 @@ focus_tree = {
 		relative_position_id = BRA_use_the_national_security_law
 		prerequisite = { focus = BRA_use_the_national_security_law }
 		#prerequisite = { focus = BRA_court_the_military }
-		cost = 10
+		cost = 5
 		ai_will_do = {
 			factor = 15
 		}
@@ -7387,7 +7387,7 @@ focus_tree = {
 		relative_position_id = BRA_penal_battalions
 		prerequisite = { focus = BRA_penal_battalions }
 		#prerequisite = { focus = BRA_court_the_military }
-		cost = 5
+		cost = 2.5
 		ai_will_do = {
 			factor = 10
 		}
@@ -7409,7 +7409,7 @@ focus_tree = {
 		y = 2
 		relative_position_id = BRA_use_the_national_security_law
 		prerequisite = { focus = BRA_use_the_national_security_law }
-		cost = 10
+		cost = 5
 		ai_will_do = {
 			factor = 15
 		}
@@ -7442,7 +7442,7 @@ focus_tree = {
 		y = 1
 		relative_position_id = BRA_empire_of_brazil
 		prerequisite = { focus = BRA_empire_of_brazil }
-		cost = 5
+		cost = 2.5
 		ai_will_do = {
 			factor = 15
 		}
@@ -7474,7 +7474,7 @@ focus_tree = {
 		y = 1
 		relative_position_id = BRA_reclaim_territory_in_south_america
 		prerequisite = { focus = BRA_demand_portugese_territory focus = BRA_demand_portugese_submission focus = BRA_reclaim_territory_in_south_america }
-		cost = 5
+		cost = 2.5
 		ai_will_do = {
 			factor = 15
 			modifier = {
@@ -7510,7 +7510,7 @@ focus_tree = {
 		relative_position_id = BRA_empire_of_brazil
 		prerequisite = { focus = BRA_empire_of_brazil }
 		mutually_exclusive = { focus = BRA_demand_portugese_submission }
-		cost = 5
+		cost = 2.5
 		ai_will_do = {
 			factor = 13
 			modifier = {
@@ -7557,7 +7557,7 @@ focus_tree = {
 		relative_position_id = BRA_empire_of_brazil
 		prerequisite = { focus = BRA_empire_of_brazil }
 		mutually_exclusive = { focus = BRA_demand_portugese_territory }
-		cost = 10
+		cost = 5
 		ai_will_do = {
 			factor = 5
 			modifier = {
@@ -7607,7 +7607,7 @@ focus_tree = {
 		y = 1
 		relative_position_id = BRA_demand_portugese_territory
 		prerequisite = { focus = BRA_demand_portugese_territory focus = BRA_demand_portugese_submission focus = BRA_reclaim_territory_in_south_america }
-		cost = 10
+		cost = 5
 		ai_will_do = {
 			factor = 30
 		}
@@ -7629,7 +7629,7 @@ focus_tree = {
 		y = 1
 		relative_position_id = BRA_demand_portugese_territory
 		prerequisite = { focus = BRA_demand_portugese_territory focus = BRA_demand_portugese_submission focus = BRA_reclaim_territory_in_south_america }
-		cost = 10
+		cost = 5
 		ai_will_do = {
 			factor = 1
 			modifier = {
@@ -7676,7 +7676,7 @@ focus_tree = {
 		y = 1
 		relative_position_id = BRA_reward_army_loyalty
 		mutually_exclusive = { focus = BRA_support_rural_folk }
-		cost = 10
+		cost = 5
 		ai_will_do = {
 			factor = 5
 		}
@@ -7703,7 +7703,7 @@ focus_tree = {
 		x = -3
 		y = 1
 		relative_position_id = BRA_reinvigorate_the_navy
-		cost = 10
+		cost = 5
 		ai_will_do = {
 			factor = 10
 		}
@@ -7752,7 +7752,7 @@ focus_tree = {
 		y = 1
 		relative_position_id = BRA_support_the_landowners
 		mutually_exclusive = { focus = BRA_consolidation_of_labor_laws }
-		cost = 10
+		cost = 5
 		ai_will_do = {
 			factor = 5
 		}
@@ -7814,7 +7814,7 @@ focus_tree = {
 		y = 1
 		relative_position_id = BRA_support_the_landowners
 		mutually_exclusive = { focus = BRA_support_industrialists }
-		cost = 10
+		cost = 5
 		ai_will_do = {
 			factor = 10
 		}
@@ -7894,7 +7894,7 @@ focus_tree = {
 		y = 1
 		prerequisite = { focus = BRA_promote_resource_extraction focus = BRA_companhia_siderurgica_nacional }
 		relative_position_id = BRA_promote_resource_extraction
-		cost = 5
+		cost = 2.5
 		available = {
 		}
 	
@@ -7948,7 +7948,7 @@ focus_tree = {
 		y = 1
 		search_filters = { FOCUS_FILTER_ANNEXATION }
 		relative_position_id = BRA_italian_cooperation
-		cost = 10
+		cost = 5
 		ai_will_do = {
 			factor = 20
 		}
