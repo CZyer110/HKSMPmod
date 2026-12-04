@@ -1,7 +1,7 @@
 HKS_decisions = {	
 	HKS_give_me_horsttool = { # Тулпак
 
-		icon = GFX_decision_generic_industry
+		icon = GFX_decision_generic_form_nation
 
 		visible = {
 			var:global.toolpack_owner = {
@@ -48,8 +48,29 @@ HKS_decisions = {
 			air_experience = 10
 		}	
 	}
+	HKS_add_convoy = { #спизжено by Лёхакал
+		priority = 100
+        icon = SWE_set_navy_budget
+        allowed = {
+ 		}
+		visible = {
+			is_ai = no
+		}
+        days_remove = 10
+        cost = 0
+        complete_effect = {
+            add_manpower = -1
+            add_equipment_to_stockpile = {
+                type = convoy_1
+                amount = 1
+            }
+        }
+        ai_will_do = {
+            factor = 0
+        }
+    }
 	HKS_interface = {
-		icon = GFX_decision_generic_industry
+		icon = GFX_decision_generic_unknown
 		available = {
 		}
 		visible = {
