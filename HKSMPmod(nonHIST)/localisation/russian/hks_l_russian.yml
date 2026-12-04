@@ -63,6 +63,14 @@
  fast_conference_off_text: "Выключены"
  fast_conference_off_text_desc: "Быстрые конференции выключены"
  
+ generic_focus_name: "Общие фокусы"
+ generic_focus_vanilla_text: "Ванила"
+ generic_focus_vanilla_text_desc: "Фокусы для стран без собственных фокусов будут ванильными"
+ generic_focus_ethiopian_text: "Эфиопские миноры"
+ generic_focus_ethiopian_text_desc: "Фокусы для стран без собственных фокусов будут как для эфиопских варлордов"
+ generic_focus_improved_text: "Улучшенные фокусы"
+ generic_focus_improved_text_desc: "Фокусы для стран без собственных фокусов будут взяты с мода Generic Focus Tree Rework (Updated & Rebalanced)"
+ 
  sooo_optimisation_name: "Оптимизация"
  sooo_optimisation_on_text: "Включена"
  sooo_optimisation_on_text_desc: "SOO Optimization мод. При включении слабые страны Южной Америки, Азии, Африки, Центральной Америки получат нацдух на уменьшение войск и неучастие в мировой политике"

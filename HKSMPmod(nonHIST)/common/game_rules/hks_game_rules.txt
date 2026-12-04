@@ -259,3 +259,24 @@ hks_specura_base_percent = {
 		desc = base_percent_sp_0_desc
 	}
 }
+
+hks_generic_focus = {
+	name = generic_focus_name
+	group = hks_rules
+	icon = "GFX_decision_generic_orginization_of_african_unity"
+	default = {
+		name = generic_focus_vanilla
+		text = generic_focus_vanilla_text
+		desc = generic_focus_vanilla_text_desc
+	}
+	option = {
+		name = generic_focus_ethiopian
+		text = generic_focus_ethiopian_text
+		desc = generic_focus_ethiopian_text_desc
+	}
+	option = {
+		name = generic_focus_improved
+		text = generic_focus_improved_text
+		desc = generic_focus_improved_text_desc
+	}
+}

@@ -68,14 +68,6 @@ on_actions = {
 						}
 					}
 					add_ideas = sooo_game_speed_balance
-					set_rule = { #DLC
-						can_not_declare_war = yes
-					}
-					country_lock_all_division_template = yes
-					add_equipment_to_stockpile = {
-						type = infantry_equipment
-						amount = 3000
-					}
 				}
 			}
 			else_if = {
@@ -294,10 +286,6 @@ on_actions = {
 						}
 					}
 					add_ideas = sooo_game_speed_balance
-					set_rule = { #DLC
-						can_not_declare_war = yes
-					}
-					country_lock_all_division_template = yes
 				}
 			}
 		}
@@ -327,14 +315,6 @@ on_actions = {
 						}
 					}
 					add_ideas = sooo_game_speed_balance
-					set_rule = { #DLC
-						can_not_declare_war = yes
-					}
-					country_lock_all_division_template = yes
-					add_equipment_to_stockpile = {
-						type = infantry_equipment
-						amount = 3000
-					}
 				}
 			}
         }

@@ -92,6 +92,42 @@ on_actions = {
 					add_ideas = min_sp_0
 				}
 			}
+			if = {
+				limit = {
+					NOT = {
+						has_game_rule = {
+							rule = hks_specura_base_percent
+							option = base_percent_sp_0
+						}
+					}
+				}
+				NEP = {add_ideas = NEP_royal_army}
+			}
+			# generic focus
+			if = {
+				limit = {
+					has_game_rule = {
+						rule = hks_generic_focus
+						option = generic_focus_ethiopian
+					}
+				}
+				every_possible_country = {
+					limit = { has_focus_tree = generic_focus }
+					load_focus_tree = horn_of_africa_tree
+				}
+			}
+			if = {
+				limit = {
+					has_game_rule = {
+						rule = hks_generic_focus
+						option = generic_focus_improved
+					}
+				}
+				every_possible_country = {
+					limit = { has_focus_tree = generic_focus }
+					load_focus_tree = RCP_generic_focus
+				}
+			}
         }
     }
 }

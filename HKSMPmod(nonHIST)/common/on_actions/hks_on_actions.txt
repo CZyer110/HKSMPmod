@@ -76,6 +76,179 @@ on_actions = {
     }
     on_startup = {
         effect = {
+			every_country = { # Открытие шаблонов для редактирования
+				country_lock_all_division_template = no
+				#USSR
+				if = {
+					limit = {
+						has_template = "NKVD Pogranichnaya Diviziya"
+					}
+					set_division_template_lock = {
+						division_template = "NKVD Pogranichnaya Diviziya"
+						is_locked = no
+					}
+				}
+				#Ethiopia
+				if = {
+					limit = {
+						has_template = "Kebur Zabagna"
+					}
+					set_division_template_lock = {
+						division_template = "Kebur Zabagna"
+						is_locked = no
+					}
+				}
+				if = {
+					limit = {
+						has_template = "Chitet Sefari"
+					}
+					set_division_template_lock = {
+						division_template = "Chitet Sefari"
+						is_locked = no
+					}
+				}
+				#Italy
+				if = { #
+					limit = {
+						has_template = "Truppe Irregolari a Cavallo"
+					}
+					set_division_template_lock = {
+						division_template = "Truppe Irregolari a Cavallo"
+						is_locked = no
+					}
+				}
+				if = { #
+					limit = {
+						has_template = "Banda Indigena Irregolare"
+					}
+					set_division_template_lock = {
+						division_template = "Banda Indigena Irregolare"
+						is_locked = no
+					}
+				}
+				if = { #
+					limit = {
+						has_template = "Camicie Nere" 
+					}
+					set_division_template_lock = {
+						division_template = "Camicie Nere"
+						is_locked = no
+					}
+				}
+				if = { #
+					limit = {
+						has_template = "Banda Irregolare Eritrea"
+					}
+					set_division_template_lock = {
+						division_template = "Banda Irregolare Eritrea"
+						is_locked = no
+					}
+				}
+				if = { #
+					limit = {
+						has_template = "Banda Irregolare Somala"
+					}
+					set_division_template_lock = {
+						division_template = "Banda Irregolare Somala"
+						is_locked = no
+					}
+				}
+				if = { #
+					limit = {
+						has_template = "Banda Irregolare Libica"
+					}
+					set_division_template_lock = {
+						division_template = "Banda Irregolare Libica"
+						is_locked = no
+					}
+				}
+				if = { #
+					limit = {
+						has_template = "Banda Indigena Irregolare"
+					}
+					set_division_template_lock = {
+						division_template = "Banda Indigena Irregolare"
+						is_locked = no
+					}
+				}
+				#SEA
+				#Mengukuo
+				if = {
+					limit = {
+						has_template = "Mongol Levy"
+					}
+					set_division_template_lock = {
+						division_template = "Mongol Levy"
+						is_locked = no
+					}
+				}
+				#Japan
+				if = {
+					limit = {
+						has_template = "Kantō-gun Hohei Shidan"
+					}
+					set_division_template_lock = {
+						division_template = "Kantō-gun Hohei Shidan"
+						is_locked = no
+					}
+				}
+				if = {
+					limit = {
+						has_template = "Dai-Nippon Teikoku Rikugun Hohei Shidan"
+					}
+					set_division_template_lock = {
+						division_template = "Dai-Nippon Teikoku Rikugun Hohei Shidan"
+						is_locked = no
+					}
+				}
+				if = {
+					limit = {
+						has_template = "Ashigaru Levy"
+					}
+					set_division_template_lock = {
+						division_template = "Ashigaru Levy"
+						is_locked = no
+					}
+				}
+				if = {
+					limit = {
+						has_template = "Kokumin Giyū Sentōtai"
+					}
+					set_division_template_lock = {
+						division_template = "Kokumin Giyū Sentōtai"
+						is_locked = no
+					}
+				}
+				#Manchuria
+				if = {
+					limit = {
+						has_template = "Yong Ying"
+					}
+					set_division_template_lock = {
+						division_template = "Yong Ying"
+						is_locked = no
+					}
+				}
+				if = {
+					limit = {
+						has_template = "Rebel Forces"
+					}
+					set_division_template_lock = {
+						division_template = "Rebel Forces"
+						is_locked = no
+					}
+				}
+				#China
+				if = {
+					limit = {
+						has_template = "Blueshirt Militia"
+					}
+					set_division_template_lock = {
+						division_template = "Blueshirt Militia"
+						is_locked = no
+					}
+				}
+			}
 			every_country = { # Законы оккупации
 				if = {
 					limit = { has_government = democratic }

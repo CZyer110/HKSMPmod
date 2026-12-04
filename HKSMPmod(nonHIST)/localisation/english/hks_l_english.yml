@@ -63,6 +63,14 @@
  fast_conference_off_text: "Disabled"
  fast_conference_off_text_desc: "Fast conferences are disabled"
  
+ generic_focus_name: "Generic focuses"
+ generic_focus_vanilla_text: "Vanilla"
+ generic_focus_vanilla_text_desc: "Focuses for countries without their own focus trees will be vanilla"
+ generic_focus_ethiopian_text: "Ethiopian minors"
+ generic_focus_ethiopian_text_desc: "Focuses for countries without their own focus trees will be like those of the Ethiopian warlords"
+ generic_focus_improved_text: "Improved focuses"
+ generic_focus_improved_text_desc: "Focuses for countries without their own focus trees will be taken from the Generic Focus Tree Rework (Updated & Rebalanced) mod"
+ 
  sooo_optimisation_name: "Optimization"
  sooo_optimisation_on_text: "Enabled"
  sooo_optimisation_on_text_desc: "SOO Optimization mod. When enabled, weak countries in South America, Asia, Africa and Central America receive a national spirit reducing their troops and non-participation in world politics"

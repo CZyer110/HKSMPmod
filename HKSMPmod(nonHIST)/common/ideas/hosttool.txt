@@ -1,10 +1,5 @@
 ideas = {
-	country = {
-	    fix_production_idea = { 
-			modifier = { 
-				production_factory_start_efficiency_factor = 1.2 
-			}
-		}
+	hidden_ideas = {
 		sooo_game_speed_balance = {
 			name = sooo_game_speed_balance_name
 			picture = jap_supremacy_of_will
@@ -12,17 +7,17 @@ ideas = {
 			removal_cost = -1
 			
 			modifier = {
-				ai_get_ally_desire_factor = -200
-                ai_join_ally_desire_factor = -200
-                join_faction_tension = 0.5
-				conscription = -1
-				#political_power_factor = -2.5
-				industrial_capacity_dockyard = -2.5
-				industrial_capacity_factory = -2.5
-				production_factory_max_efficiency_factor = -3
-				line_change_production_efficiency_factor = -1
-				production_factory_start_efficiency_factor = 0
 				custom_modifier_tooltip = BUL_army_restrictions_mobilization_law_tt
+			}
+			on_add = {
+				country_lock_all_division_template = yes
+			}
+		}
+	}
+	country = {
+	    fix_production_idea = { 
+			modifier = { 
+				production_factory_start_efficiency_factor = 1.2 
 			}
 		}
 		sooo_non_played_country = {
